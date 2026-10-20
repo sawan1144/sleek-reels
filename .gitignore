@@ -19,3 +19,6 @@ exports/
 
 # Agent skill packs are reinstalled from skills-lock.json (npx skills add ...)
 .claude/skills/
+# Random clips that come from links in a document are kept in the repo (link downloads can fail on GitHub's servers).
+!library/random/drive-*.mp4
+!library/random/drive-*.mov

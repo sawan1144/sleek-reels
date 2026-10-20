@@ -58,14 +58,22 @@ def main():
         elif ext in {".docx", ".txt"}:
             listing = os.path.join(dest, "_links" + ext)
             gdown.download(id=f.id, output=listing, quiet=True)
-            for link_id in doc_links(listing):
+            links = doc_links(listing)
+            print(f"{name}: {len(links)} Drive links", file=sys.stderr)
+            for link_id in links:
                 if any(n.startswith(f"drive-{link_id[:10]}") for n in os.listdir(dest)):
                     continue
-                got = gdown.download(id=link_id, output=os.path.join(dest, ""), quiet=True)
+                try:
+                    got = gdown.download(id=link_id, output=os.path.join(dest, ""), quiet=True)
+                except Exception as e:  # keep going; one bad link shouldn't stop the sync
+                    got = None
+                    print(f"link {link_id}: {e}", file=sys.stderr)
                 if got:
                     ext2 = os.path.splitext(got)[1].lower() or ".mp4"
                     os.replace(got, os.path.join(dest, f"drive-{link_id[:10]}-{slug(os.path.basename(got))}{ext2}"))
                     new += 1
+                else:
+                    print(f"link {link_id}: download failed (is it shared as 'Anyone with the link'?)", file=sys.stderr)
     print(f"{len(files)} entries in Drive folder, {new} new clips", file=sys.stderr)
 
 
