@@ -1,6 +1,6 @@
 {
   "_note": "Posting time lives in .github/workflows/daily-reel.yml (cron, UTC).",
-  "mode": "approve",
+  "mode": "auto",
   "video": { "width": 1080, "height": 1920, "fps": 30 },
   "voice": {
     "promoVoiceId": "TX3LPaxmHKxFdv7VOQHJ",
