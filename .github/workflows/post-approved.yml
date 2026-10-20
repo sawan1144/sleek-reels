@@ -7,6 +7,8 @@ on:
 permissions:
   contents: write
   issues: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: post
@@ -17,6 +19,9 @@ jobs:
     if: github.event.label.name == 'approved' && github.event.issue.state == 'open'
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    # Instagram downloads the video from a public URL, so the reel is published on GitHub Pages first.
+    environment:
+      name: github-pages
     env:
       GH_TOKEN: ${{ github.token }}
       IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
@@ -36,14 +41,29 @@ jobs:
           RUN_ID=$(printf '%s' "$BODY" | grep -o 'run:[0-9T-]*' | head -1 | cut -d: -f2)
           if [ -z "$RUN_ID" ]; then echo "No run id in issue body"; exit 1; fi
           echo "run_id=$RUN_ID" >> "$GITHUB_OUTPUT"
-          mkdir -p post
+          mkdir -p post site
           gh release download "reel-$RUN_ID" --pattern reel.mp4 --dir post
           gh release view "reel-$RUN_ID" --json body --jq .body > post/caption.txt
+          cp post/reel.mp4 "site/$RUN_ID.mp4"
+          echo "<!doctype html><title>sleek reels</title>" > site/index.html
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Publish the video link
+        id: pages
+        uses: actions/deploy-pages@v4
 
       - name: Post to Instagram
         id: post
         run: |
-          RESULT=$(node pipeline/post-instagram.mjs --video post/reel.mp4 --caption post/caption.txt)
+          URL="${{ steps.pages.outputs.page_url }}${{ steps.run.outputs.run_id }}.mp4"
+          for i in $(seq 1 24); do
+            [ "$(curl -s -o /dev/null -w '%{http_code}' "$URL")" = "200" ] && break
+            sleep 5
+          done
+          RESULT=$(node pipeline/post-instagram.mjs --video post/reel.mp4 --video-url "$URL" --caption post/caption.txt)
           echo "permalink=$(echo "$RESULT" | jq -r .permalink)" >> "$GITHUB_OUTPUT"
 
       - name: Report and record
@@ -56,7 +76,7 @@ jobs:
           git config user.email "reel-bot@users.noreply.github.com"
           git add state
           git diff --cached --quiet || git commit -m "Posted reel ${{ steps.run.outputs.run_id }}"
-          git push
+          git pull --rebase -q && git push
 
       - name: Report failure
         if: failure()

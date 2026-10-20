@@ -11,7 +11,14 @@ import { readFileSync, statSync } from "node:fs";
 import { parseArgs } from "node:util";
 
 const { values: args } = parseArgs({
-  options: { video: { type: "string" }, caption: { type: "string" }, "dry-run": { type: "boolean", default: false } },
+  options: {
+    video: { type: "string" },
+    // Public https URL of the same video. Instagram Login API accounts must post this way:
+    // Instagram downloads the file itself (direct uploads are rejected).
+    "video-url": { type: "string" },
+    caption: { type: "string" },
+    "dry-run": { type: "boolean", default: false },
+  },
 });
 if (!args.video || !args.caption) throw new Error("Usage: --video <file> --caption <file>");
 
@@ -42,24 +49,34 @@ if (args["dry-run"]) {
   process.exit(0);
 }
 
-// 1. Create a resumable reel container.
-const container = await call("POST", `${API}/${userId}/media`, {
-  media_type: "REELS",
-  upload_type: "resumable",
-  share_to_feed: "true",
-  caption,
-});
-log(`container ${container.id}`);
-
-// 2. Upload the file bytes.
-const upload = await fetch(container.uri ?? `https://rupload.facebook.com/ig-api-upload/${version}/${container.id}`, {
-  method: "POST",
-  headers: { Authorization: `OAuth ${token}`, offset: "0", file_size: String(size) },
-  body: readFileSync(args.video),
-});
-const uploadBody = await upload.json().catch(() => ({}));
-if (!upload.ok || uploadBody.success === false) throw new Error(`upload failed: ${upload.status} ${JSON.stringify(uploadBody)}`);
-log(`uploaded ${(size / 1e6).toFixed(1)} MB`);
+let container;
+if (args["video-url"]) {
+  // 1. Instagram fetches the video from a public URL.
+  container = await call("POST", `${API}/${userId}/media`, {
+    media_type: "REELS",
+    video_url: args["video-url"],
+    share_to_feed: "true",
+    caption,
+  });
+  log(`container ${container.id} (fetching ${args["video-url"]})`);
+} else {
+  // 1. Resumable upload (Instagram API with Facebook Login accounts).
+  container = await call("POST", `${API}/${userId}/media`, {
+    media_type: "REELS",
+    upload_type: "resumable",
+    share_to_feed: "true",
+    caption,
+  });
+  log(`container ${container.id}`);
+  const upload = await fetch(container.uri ?? `https://rupload.facebook.com/ig-api-upload/${version}/${container.id}`, {
+    method: "POST",
+    headers: { Authorization: `OAuth ${token}`, offset: "0", file_size: String(size) },
+    body: readFileSync(args.video),
+  });
+  const uploadBody = await upload.json().catch(() => ({}));
+  if (!upload.ok || uploadBody.success === false) throw new Error(`upload failed: ${upload.status} ${JSON.stringify(uploadBody)}`);
+  log(`uploaded ${(size / 1e6).toFixed(1)} MB`);
+}
 
 // 3. Wait for Instagram to process it.
 const deadline = Date.now() + 15 * 60 * 1000;
