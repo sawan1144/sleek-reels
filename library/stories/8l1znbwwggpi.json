@@ -1,0 +1,30 @@
+{
+    "director":  "Car sickness. Cut on \"its emergency response\" before the nausea/poison payoff.",
+    "segments":  [
+                     [
+                         0,
+                         4.5
+                     ],
+                     [
+                         7.5,
+                         13.5
+                     ],
+                     [
+                         17,
+                         27.5
+                     ]
+                 ],
+    "script":  "If you read in a moving car, your eyes stay locked on the page, telling your brain you\u0027re sitting still. But the fluid in your inner ears sloshes around every time the car turns, telling your brain you\u0027re moving. Now your brain is getting two completely different signals. So it hits the emergency button. | And speaking of emergencies: if your business isn\u0027t showing up on Google, that\u0027s one. At sleek dot studio, we build websites and AI automations that get local businesses found. Comment SLEEK for a free website audit.",
+    "highlight":  [
+                      "emergency",
+                      "Google,",
+                      "sleek.studio,",
+                      "found.",
+                      "SLEEK"
+                  ],
+    "captionBand":  [
+                        1405,
+                        1565
+                    ],
+    "cta":  "Comment SLEEK"
+}

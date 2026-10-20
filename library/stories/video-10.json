@@ -1,0 +1,34 @@
+{
+    "director":  "Plasma money compounding. Cut on \"your blood money grows to...\" before the $2M reveal.",
+    "segments":  [
+                     [
+                         0,
+                         4
+                     ],
+                     [
+                         11.5,
+                         14
+                     ],
+                     [
+                         16,
+                         21
+                     ],
+                     [
+                         22,
+                         31
+                     ]
+                 ],
+    "script":  "You can sell your plasma for about fifty dollars. Your body makes it back in a few days, so you can donate again and get another fifty. Do that twice a week, and you\u0027ll make over five thousand dollars a year. Now invest that at seven percent for fifty years, and your blood money grows to | more than most local businesses ever make from a bad website. At sleek dot studio, we build websites and AI automations that actually make you money. Comment SLEEK for the real number, and a free website audit.",
+    "highlight":  [
+                      "fifty",
+                      "grows",
+                      "sleek.studio,",
+                      "money.",
+                      "SLEEK"
+                  ],
+    "captionBand":  [
+                        1405,
+                        1565
+                    ],
+    "cta":  "Comment SLEEK"
+}

@@ -1,0 +1,40 @@
+{
+  "_note": "Posting time lives in .github/workflows/daily-reel.yml (cron, UTC).",
+  "mode": "approve",
+  "video": { "width": 1080, "height": 1920, "fps": 30 },
+  "voice": {
+    "promoVoiceId": "TX3LPaxmHKxFdv7VOQHJ",
+    "model": "eleven_multilingual_v2",
+    "stability": 0.4,
+    "similarityBoost": 0.8,
+    "style": 0.35
+  },
+  "hook": {
+    "maxSeconds": 18,
+    "minSeconds": 4,
+    "targetRatio": 0.72,
+    "captions": false
+  },
+  "interrupt": { "seconds": 1.3, "text": "WAIT!" },
+  "promo": { "voiceStartSeconds": 0.35, "endCardSeconds": 1.6 },
+  "captions": {
+    "replace": [{ "say": "sleek dot studio", "show": "sleek.studio" }]
+  },
+  "whisper": { "model": "small", "language": "en" },
+  "story": {
+    "_note": "Format 2: Zach D-style story clip narrated into the sleek.studio showcase. Voice: premade 'Liam' (user preferred it over 'David - Documentary', ppLqTilh7rH7fbUVlXsf).",
+    "voice": {
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "model": "eleven_multilingual_v2",
+      "stability": 0.35,
+      "similarityBoost": 0.8,
+      "style": 0.45,
+      "speed": 1.06
+    },
+    "maxClipRate": 1.2,
+    "minClipRate": 0.7,
+    "endHoldSeconds": 1.4,
+    "musicLufs": { "intro": -30, "drop": -23 }
+  },
+  "hooksDriveFolder": "135dOolMioporDWvrii91r7esU9swVFEX"
+}

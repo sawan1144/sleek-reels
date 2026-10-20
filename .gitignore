@@ -1,0 +1,21 @@
+node_modules/
+.venv/
+__pycache__/
+work/
+output/
+renders/
+cache/
+post/
+issue.md
+.env
+*.log
+
+# Clips come from Google Drive; only the director specs (.json) are committed.
+library/**/*.mp4
+library/**/*.mov
+library/**/_links.*
+library/hooks/
+exports/
+
+# Agent skill packs are reinstalled from skills-lock.json (npx skills add ...)
+.claude/skills/

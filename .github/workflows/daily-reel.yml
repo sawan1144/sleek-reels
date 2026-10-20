@@ -1,0 +1,129 @@
+name: Daily reel
+
+on:
+  schedule:
+    # 12:30 UTC = 6:00 PM IST. GitHub may start scheduled runs 5-30 minutes late.
+    - cron: "30 12 * * *"
+  workflow_dispatch:
+    inputs:
+      format:
+        description: "story, hook or montage (blank = rotate)"
+        required: false
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: reel
+  cancel-in-progress: false
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      GH_TOKEN: ${{ github.token }}
+      RENDER_CONCURRENCY: "2"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: python/requirements-ci.txt
+
+      - name: Install FFmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Install packages
+        run: |
+          npm ci
+          npx remotion browser ensure
+          pip install -r python/requirements-ci.txt
+
+      - name: Restore caches (voiceovers, hook clips)
+        uses: actions/cache@v4
+        with:
+          path: |
+            cache
+            library/satisfying/*.mp4
+            library/stories/*.mp4
+            library/random/*.mp4
+            library/random/*.mov
+          key: reel-cache-${{ github.run_id }}
+          restore-keys: reel-cache-
+
+      - name: Sync hook clips from Google Drive
+        run: |
+          FOLDER=$(jq -r '.hooksDriveFolder' config/settings.json)
+          if [ -n "$FOLDER" ]; then python python/drive_sync.py "$FOLDER" library; else echo "No Drive folder set"; fi
+
+      - name: Make reel
+        id: reel
+        env:
+          FORMAT: ${{ inputs.format }}
+        run: |
+          ARGS=()
+          [ -n "$FORMAT" ] && ARGS+=(--format "$FORMAT")
+          META=$(PYTHON=python node pipeline/daily.mjs "${ARGS[@]}")
+          echo "$META" | jq .
+          echo "run_id=$(echo "$META" | jq -r .runId)" >> "$GITHUB_OUTPUT"
+          echo "reel=$(echo "$META" | jq -r .reel)" >> "$GITHUB_OUTPUT"
+          echo "caption=$(echo "$META" | jq -r .captionFile)" >> "$GITHUB_OUTPUT"
+          echo "hook=$(echo "$META" | jq -r .hook)" >> "$GITHUB_OUTPUT"
+          echo "format=$(echo "$META" | jq -r .format)" >> "$GITHUB_OUTPUT"
+
+      - name: Save reel as a release
+        run: |
+          gh release create "reel-${{ steps.reel.outputs.run_id }}" "${{ steps.reel.outputs.reel }}" \
+            --prerelease --title "Reel ${{ steps.reel.outputs.run_id }}" --notes-file "${{ steps.reel.outputs.caption }}"
+
+      - name: Open review issue (approve mode)
+        run: |
+          MODE=$(jq -r '.mode' config/settings.json)
+          if [ "$MODE" != "approve" ]; then exit 0; fi
+          gh label create approved --color 2EA043 --description "Post this reel to Instagram" 2>/dev/null || true
+          gh label create review --color 7C5CFF --description "Reel waiting for review" 2>/dev/null || true
+          URL="${{ github.server_url }}/${{ github.repository }}/releases/download/reel-${{ steps.reel.outputs.run_id }}/reel.mp4"
+          {
+            echo "<!-- run:${{ steps.reel.outputs.run_id }} -->"
+            echo "### New reel ready"
+            echo ""
+            echo "▶️ **Watch:** $URL"
+            echo ""
+            echo "- Hook: \`${{ steps.reel.outputs.hook }}\`"
+            echo "- Format: \`${{ steps.reel.outputs.format }}\`"
+            echo ""
+            echo "**Caption**"
+            echo '```'
+            cat "${{ steps.reel.outputs.caption }}"
+            echo '```'
+            echo ""
+            echo "✅ Add the **approved** label to post it. ❌ Close this issue to skip it."
+          } > issue.md
+          gh issue create --title "Reel ready: ${{ steps.reel.outputs.run_id }}" --body-file issue.md --label review
+
+      - name: Post to Instagram (auto mode)
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: |
+          MODE=$(jq -r '.mode' config/settings.json)
+          if [ "$MODE" != "auto" ]; then exit 0; fi
+          RESULT=$(node pipeline/post-instagram.mjs --video "${{ steps.reel.outputs.reel }}" --caption "${{ steps.reel.outputs.caption }}")
+          node pipeline/mark-posted.mjs "${{ steps.reel.outputs.run_id }}" "$(echo "$RESULT" | jq -r .permalink)"
+
+      - name: Save history and generated sound effects
+        run: |
+          git config user.name "reel-bot"
+          git config user.email "reel-bot@users.noreply.github.com"
+          git add state assets/sfx
+          git diff --cached --quiet || git commit -m "Reel ${{ steps.reel.outputs.run_id }}"
+          git push

@@ -1,0 +1,28 @@
+{
+  "_note": "Format 1 scripts, read by the 'product voice'. {thing} = what the hook showed, {seconds} = hook length in words. The | marks split the scenes: watch-time callout | imagine | showcase | call to action.",
+  "voice": {
+    "voiceId": "Om3rzUO66ZjsuM1vCdxW",
+    "model": "eleven_multilingual_v2",
+    "stability": 0.55,
+    "similarityBoost": 0.8,
+    "style": 0.15,
+    "speed": 1.04
+  },
+  "scripts": [
+    {
+      "id": "still-watching",
+      "script": "You just watched {thing} for {seconds} seconds. And you're still watching. | Now imagine that was your business. | At sleek dot studio, we build websites people can't stop looking at. | Comment SLEEK for a free website audit.",
+      "highlight": ["still", "your", "business.", "sleek.studio,", "SLEEK"]
+    },
+    {
+      "id": "didnt-scroll",
+      "script": "That was {seconds} seconds of {thing}. And you didn't scroll. | Imagine your customers felt that way about your website. | That's what we build at sleek dot studio. | Comment SLEEK and we'll show you how.",
+      "highlight": ["didn't", "scroll.", "customers", "sleek.studio.", "SLEEK"]
+    },
+    {
+      "id": "three-seconds",
+      "script": "{thing}. {seconds} seconds. That's how long it held your attention. | Your website gets about three. | We fix that at sleek dot studio. | Comment SLEEK for a free audit.",
+      "highlight": ["attention.", "three.", "fix", "sleek.studio.", "SLEEK"]
+    }
+  ]
+}

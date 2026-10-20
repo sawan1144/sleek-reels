@@ -1,0 +1,11 @@
+{
+  "_note": "Sites shown in the business part of story reels. Entries with a 'url' are captured by `node pipeline/capture-sites.mjs [id]` (full-page desktop + mobile). 'views' limits which captures are used. Entries without a url use their screenshot files as-is.",
+  "sites": [
+    { "id": "sleek-studio", "name": "sleek.studio", "type": "Our agency", "accent": "#8B7CF6", "url": "https://www.sleekstudio.dev/" },
+    { "id": "maya-reynolds", "name": "Dr. Maya Reynolds", "type": "Therapist", "accent": "#9DB08A", "url": "https://interview-project-phi-dusky.vercel.app/" },
+    { "id": "oblik", "name": "SV Construction", "type": "Construction", "accent": "#B8862F", "url": "https://oblik-design-agency-3j81.arcada.app/" },
+    { "id": "remco-roofing", "name": "Remco Roofing", "type": "Roofer", "accent": "#E3111B", "url": "https://remcoroofing.vercel.app/" },
+    { "id": "renovate-restore", "name": "Renovate & Restore", "type": "Renovation", "accent": "#E8467C", "url": "https://renovateandrestore.vercel.app/", "views": ["mobile"] },
+    { "id": "unique-car-details", "name": "The Unique Car Details", "type": "Car detailing", "accent": "#D9C29B", "url": "https://uniquecardetails.vercel.app/" }
+  ]
+}

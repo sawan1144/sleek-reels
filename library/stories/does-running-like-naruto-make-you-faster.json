@@ -1,0 +1,16 @@
+{
+    "director":  "Naruto run. Cut at 12.5s right as the narrator turns (\"But...\"), before the 3% slower reveal.",
+    "clipEnd":  12.5,
+    "captionBand":  [
+                        1405,
+                        1565
+                    ],
+    "script":  "If you leaned forward and sprinted through a race Naruto style, could you actually run faster? Leaning forward means less air hitting your body, which could make you a little quicker. | But if you really want to outrun your competition, you need a website from sleek dot studio. We build fast websites and AI automations that leave other local businesses behind. Comment SLEEK for a free website audit.",
+    "highlight":  [
+                      "faster?",
+                      "outrun",
+                      "sleek.studio.",
+                      "SLEEK"
+                  ],
+    "cta":  "Comment SLEEK"
+}

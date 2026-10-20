@@ -1,0 +1,50 @@
+{
+  "_note": "One promo is picked per reel, rotating. Each beat is one spoken line plus the scene shown while it's spoken. Scenes: slam, search, loss, missed, build, automate, cta (each at most once per promo). In 'text', wrap the accent words in *stars*.",
+  "hashtags": "#smallbusiness #localbusiness #webdesign #aiautomation #websitedesign #entrepreneur #businessowner #marketing",
+  "promos": [
+    {
+      "id": "losing-customers",
+      "caption": "Wait for it... 👀 Comment SLEEK for part 2. Local business owner? We build websites + AI automations that bring you customers on autopilot.",
+      "beats": [
+        { "say": "Hold up. Before you see how this ends...", "scene": "slam", "text": "Hold *up.*" },
+        { "say": "if you run a local business that customers can't find online,", "scene": "search", "text": "They can't *find you*", "query": "best plumber near me" },
+        { "say": "you're losing money every single day.", "scene": "loss", "text": "Losing money *daily*" },
+        { "say": "At sleek dot studio, we build fast, modern websites", "scene": "build", "text": "Websites that *sell*", "site": "yourbusiness.com" },
+        { "say": "and AI automations that answer leads, book appointments, and follow up for you.", "scene": "automate", "text": "AI that *books for you*" },
+        { "say": "Comment SLEEK, and we'll send you part two, plus a free website audit.", "scene": "cta", "cta": "Comment SLEEK", "sub": "for part 2 + a free website audit" }
+      ]
+    },
+    {
+      "id": "missed-calls",
+      "caption": "The ending is wild 😳 Comment SLEEK for part 2. We help local businesses never miss a lead again with AI automations + modern websites.",
+      "beats": [
+        { "say": "Wait, wait, wait. Quick question.", "scene": "slam", "text": "Quick *question.*" },
+        { "say": "How many customers did you miss this week because nobody picked up the phone?", "scene": "missed", "text": "Every missed call is a *lost customer*" },
+        { "say": "At sleek dot studio, we build AI automations that reply to every lead in seconds,", "scene": "automate", "text": "Replies in *seconds*" },
+        { "say": "and websites that turn visitors into bookings.", "scene": "build", "text": "Visitors into *bookings*", "site": "yourbusiness.com" },
+        { "say": "Comment SLEEK, and we'll send you part two and a free audit.", "scene": "cta", "cta": "Comment SLEEK", "sub": "for part 2 + a free business audit" }
+      ]
+    },
+    {
+      "id": "competitors",
+      "caption": "You NEED to see the ending 🤯 Comment SLEEK and we'll send part 2. Local businesses: we build the websites + AI automations your competitors already use.",
+      "beats": [
+        { "say": "Pause. Before the ending, real talk.", "scene": "slam", "text": "Real *talk.*" },
+        { "say": "Your competitors are getting found on Google while you rely on word of mouth.", "scene": "search", "text": "Your competitors *rank first*", "query": "salon near me" },
+        { "say": "At sleek dot studio, we design websites that rank,", "scene": "build", "text": "Websites that *rank*", "site": "yourbusiness.com" },
+        { "say": "and AI systems that follow up with every lead automatically.", "scene": "automate", "text": "Every lead, *followed up*" },
+        { "say": "Comment SLEEK for part two, and a free website audit.", "scene": "cta", "cta": "Comment SLEEK", "sub": "for part 2 + a free website audit" }
+      ]
+    },
+    {
+      "id": "autopilot",
+      "caption": "Don't scroll yet 😅 Comment SLEEK for part 2! We build websites + AI automations that run your local business on autopilot.",
+      "beats": [
+        { "say": "Hang on. Before we get to the good part...", "scene": "slam", "text": "Hang *on.*" },
+        { "say": "imagine your business answering customers, booking jobs, and sending follow ups while you sleep.", "scene": "automate", "text": "Your business on *autopilot*" },
+        { "say": "That's what we build at sleek dot studio. Modern websites and AI automations for local businesses.", "scene": "build", "text": "Built for *local businesses*", "site": "yourbusiness.com" },
+        { "say": "Comment SLEEK, and we'll send you part two plus a free audit.", "scene": "cta", "cta": "Comment SLEEK", "sub": "for part 2 + a free audit" }
+      ]
+    }
+  ]
+}

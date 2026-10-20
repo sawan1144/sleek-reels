@@ -1,0 +1,63 @@
+name: Post approved reel
+
+on:
+  issues:
+    types: [labeled]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: post
+  cancel-in-progress: false
+
+jobs:
+  post:
+    if: github.event.label.name == 'approved' && github.event.issue.state == 'open'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      GH_TOKEN: ${{ github.token }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      ISSUE: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Find the reel for this issue
+        id: run
+        env:
+          BODY: ${{ github.event.issue.body }}
+        run: |
+          RUN_ID=$(printf '%s' "$BODY" | grep -o 'run:[0-9T-]*' | head -1 | cut -d: -f2)
+          if [ -z "$RUN_ID" ]; then echo "No run id in issue body"; exit 1; fi
+          echo "run_id=$RUN_ID" >> "$GITHUB_OUTPUT"
+          mkdir -p post
+          gh release download "reel-$RUN_ID" --pattern reel.mp4 --dir post
+          gh release view "reel-$RUN_ID" --json body --jq .body > post/caption.txt
+
+      - name: Post to Instagram
+        id: post
+        run: |
+          RESULT=$(node pipeline/post-instagram.mjs --video post/reel.mp4 --caption post/caption.txt)
+          echo "permalink=$(echo "$RESULT" | jq -r .permalink)" >> "$GITHUB_OUTPUT"
+
+      - name: Report and record
+        run: |
+          gh issue comment "$ISSUE" --body "🚀 Posted: ${{ steps.post.outputs.permalink }}"
+          gh issue edit "$ISSUE" --remove-label review
+          gh issue close "$ISSUE"
+          node pipeline/mark-posted.mjs "${{ steps.run.outputs.run_id }}" "${{ steps.post.outputs.permalink }}"
+          git config user.name "reel-bot"
+          git config user.email "reel-bot@users.noreply.github.com"
+          git add state
+          git diff --cached --quiet || git commit -m "Posted reel ${{ steps.run.outputs.run_id }}"
+          git push
+
+      - name: Report failure
+        if: failure()
+        run: gh issue comment "$ISSUE" --body "⚠️ Posting failed. See ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}. Remove and re-add the **approved** label to retry."

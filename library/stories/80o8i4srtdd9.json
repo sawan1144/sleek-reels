@@ -1,0 +1,37 @@
+{
+    "director":  "Missing-dollar hotel puzzle (50s). Tightened to 5 segments; cut on \"where did the missing dollar go?\"",
+    "segments":  [
+                     [
+                         0,
+                         4.2
+                     ],
+                     [
+                         8.6,
+                         12.8
+                     ],
+                     [
+                         24,
+                         29.8
+                     ],
+                     [
+                         32,
+                         35
+                     ],
+                     [
+                         44.5,
+                         49.8
+                     ]
+                 ],
+    "captionBand":  [
+                        1405,
+                        1565
+                    ],
+    "script":  "Three friends check into a hotel room that costs thirty dollars, so they each pay ten. Then the manager realizes the room was only twenty five. The bellhop takes back five dollars, gives each friend one, and quietly pockets the other two. So each friend paid nine. Nine times three is twenty seven, plus the bellhop\u0027s two is twenty nine. So where did the missing dollar go? | It went into a website from sleek dot studio, the smartest dollar a local business can spend. We build websites and AI automations that bring customers in, instead of losing them. Comment SLEEK for a free website audit.",
+    "highlight":  [
+                      "missing",
+                      "sleek.studio,",
+                      "smartest",
+                      "SLEEK"
+                  ],
+    "cta":  "Comment SLEEK"
+}

@@ -1,0 +1,2 @@
+# What the daily GitHub job needs (WhisperX is only used locally when directing clips).
+gdown==6.3.0

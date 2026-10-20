@@ -1,0 +1,7 @@
+{
+  "_note": "Story spec for one clip. 'script' is everything the narrator says. Put a | where the video switches from the story clip to the sleek.studio showcase. Later the director step writes these automatically.",
+  "clipEnd": 13.3,
+  "storyCaptions": false,
+  "script": "If a submarine starts to fail, the sailor hooks a tube from their suit to the ship. The ship pumps the suit full of pressurized air, while the escape hatch floods until it matches the pressure outside. Then the door opens, and the sailor shoots straight to the top. | Just like your business on Google, with a website by sleek dot studio. We build fast, beautiful websites and AI automations for local businesses, so customers find you, book you, and keep coming back. Comment SLEEK for a free website audit.",
+  "highlight": ["sleek.studio", "Google", "SLEEK", "free"]
+}

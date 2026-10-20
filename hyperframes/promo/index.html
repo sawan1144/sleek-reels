@@ -1,0 +1,252 @@
+<!doctype html>
+<html
+  lang="en"
+  data-composition-variables='[
+    {"id":"line1","type":"string","label":"Headline 1","default":"Your business is invisible online"},
+    {"id":"line2","type":"string","label":"Headline 2","default":"We build websites that sell"},
+    {"id":"line3","type":"string","label":"Headline 3","default":"AI that books your customers"},
+    {"id":"cta","type":"string","label":"CTA","default":"Comment SLEEK"},
+    {"id":"ctaSub","type":"string","label":"CTA subline","default":"for part 2 + a free website audit"},
+    {"id":"brand","type":"string","label":"Brand","default":"sleek.studio"},
+    {"id":"handle","type":"string","label":"Handle","default":"@sleek.studio"},
+    {"id":"endCard","type":"number","label":"End card seconds","default":2.6,"min":1,"max":6,"step":0.1},
+    {"id":"bg","type":"color","label":"Background","default":"#07070A"},
+    {"id":"surface","type":"color","label":"Surface","default":"#14141B"},
+    {"id":"text","type":"color","label":"Text","default":"#F5F5F7"},
+    {"id":"muted","type":"color","label":"Muted","default":"#9A9AA8"},
+    {"id":"accent","type":"color","label":"Accent","default":"#7C5CFF"},
+    {"id":"accent2","type":"color","label":"Accent 2","default":"#22D3EE"}
+  ]'
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>sleek.studio promo</title>
+    <script src="gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Inter"; src: url("fonts/inter-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+      @font-face { font-family: "Inter"; src: url("fonts/inter-latin-800-normal.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("fonts/inter-latin-900-normal.woff2") format("woff2"); font-weight: 900; }
+      @font-face { font-family: "Space Grotesk"; src: url("fonts/space-grotesk-latin-700-normal.woff2") format("woff2"); font-weight: 700; }
+
+      body { margin: 0; background: #07070a; }
+      #root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: var(--bg);
+        color: var(--text);
+        font-family: "Inter", sans-serif;
+      }
+
+      /* Ambient background */
+      .blob { position: absolute; border-radius: 50%; filter: blur(140px); opacity: 0.55; }
+      #blob-a { width: 760px; height: 760px; left: -220px; top: 180px; background: var(--accent); }
+      #blob-b { width: 680px; height: 680px; right: -240px; top: 980px; background: var(--accent2); opacity: 0.35; }
+      #grid {
+        position: absolute; inset: 0;
+        background-image:
+          linear-gradient(rgba(255,255,255,0.045) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255,255,255,0.045) 1px, transparent 1px);
+        background-size: 72px 72px;
+      }
+
+      /* Brand bar */
+      #brandbar {
+        position: absolute; left: 80px; right: 80px; top: 130px; height: 70px;
+        display: flex; align-items: center; justify-content: space-between;
+      }
+      #logo { display: flex; align-items: center; gap: 18px; font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 46px; letter-spacing: -1px; }
+      #logo-mark { width: 52px; height: 52px; border-radius: 15px; background: linear-gradient(135deg, var(--accent), var(--accent2)); }
+      #pill { padding: 12px 24px; border-radius: 999px; border: 2px solid rgba(255,255,255,0.18); color: var(--muted); font-weight: 500; font-size: 26px; }
+
+      /* Headlines */
+      #headlines { position: absolute; left: 80px; right: 80px; top: 250px; height: 320px; }
+      .headline {
+        position: absolute; left: 0; right: 0; top: 0;
+        font-weight: 900; font-size: 92px; line-height: 1.02; letter-spacing: -3px;
+        opacity: 0;
+      }
+      .headline .hl { background: linear-gradient(90deg, var(--accent), var(--accent2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+      /* Website mockup */
+      #stage { position: absolute; left: 90px; right: 90px; top: 610px; height: 520px; }
+      #browser {
+        position: absolute; inset: 0; border-radius: 34px; background: var(--surface);
+        border: 2px solid rgba(255,255,255,0.10); overflow: hidden;
+        box-shadow: 0 40px 120px rgba(0,0,0,0.55);
+      }
+      #browser-top { height: 64px; display: flex; align-items: center; gap: 12px; padding: 0 28px; border-bottom: 2px solid rgba(255,255,255,0.06); }
+      .dot { width: 16px; height: 16px; border-radius: 50%; background: rgba(255,255,255,0.18); }
+      #url { margin-left: 20px; flex: 1; height: 34px; border-radius: 10px; background: rgba(255,255,255,0.06); color: var(--muted); font-size: 20px; font-weight: 500; display: flex; align-items: center; padding-left: 18px; }
+      #site { position: relative; padding: 34px 40px; }
+      .bar { height: 26px; border-radius: 8px; background: rgba(255,255,255,0.12); transform-origin: left center; }
+      #site-nav { display: flex; gap: 18px; margin-bottom: 40px; }
+      #site-nav .bar { width: 90px; height: 18px; }
+      #site-nav .bar:first-child { width: 150px; background: linear-gradient(90deg, var(--accent), var(--accent2)); }
+      #hero-1 { width: 78%; height: 44px; margin-bottom: 18px; background: rgba(255,255,255,0.85); }
+      #hero-2 { width: 56%; height: 44px; margin-bottom: 34px; background: rgba(255,255,255,0.85); }
+      #hero-3 { width: 70%; margin-bottom: 40px; }
+      #cta-btn {
+        display: inline-flex; align-items: center; justify-content: center;
+        height: 74px; padding: 0 42px; border-radius: 18px; font-weight: 800; font-size: 30px; color: #fff;
+        background: linear-gradient(90deg, var(--accent), var(--accent2));
+      }
+      #cursor { position: absolute; left: 520px; top: 420px; width: 0; height: 0; border-left: 22px solid transparent; border-right: 22px solid transparent; border-bottom: 40px solid #fff; }
+
+      /* Automation chat */
+      #chat { position: absolute; inset: 0; border-radius: 34px; background: var(--surface); border: 2px solid rgba(255,255,255,0.10); padding: 40px; box-sizing: border-box; opacity: 0; }
+      #chat-head { display: flex; align-items: center; gap: 18px; font-weight: 800; font-size: 30px; margin-bottom: 30px; }
+      #ai-badge { padding: 8px 16px; border-radius: 10px; background: linear-gradient(90deg, var(--accent), var(--accent2)); font-size: 22px; color: #fff; }
+      .bubble { max-width: 76%; padding: 22px 28px; border-radius: 26px; font-size: 30px; font-weight: 500; line-height: 1.25; margin-bottom: 20px; opacity: 0; }
+      .bubble.in { background: rgba(255,255,255,0.09); border-bottom-left-radius: 8px; }
+      .bubble.out { margin-left: auto; background: linear-gradient(90deg, var(--accent), var(--accent2)); color: #fff; border-bottom-right-radius: 8px; }
+      #booked { display: flex; align-items: center; gap: 16px; padding: 20px 26px; border-radius: 20px; background: rgba(34, 211, 120, 0.14); border: 2px solid rgba(34, 211, 120, 0.5); font-weight: 800; font-size: 30px; opacity: 0; }
+      #check { width: 40px; height: 40px; border-radius: 50%; background: #22d378; }
+
+      /* Chips */
+      #chips { position: absolute; left: 80px; right: 80px; top: 1455px; display: flex; gap: 18px; justify-content: center; }
+      .chip { padding: 16px 28px; border-radius: 999px; background: rgba(255,255,255,0.07); border: 2px solid rgba(255,255,255,0.14); font-weight: 800; font-size: 28px; opacity: 0; }
+
+      /* End card */
+      #endcard {
+        position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+        background: radial-gradient(circle at 50% 40%, var(--accent) 0%, var(--bg) 70%);
+        opacity: 0;
+      }
+      #end-logo { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 60px; margin-bottom: 60px; letter-spacing: -1px; }
+      #end-cta {
+        font-weight: 900; font-size: 104px; letter-spacing: -3px; line-height: 1; text-align: center; white-space: nowrap;
+        padding: 36px 52px; border-radius: 40px; background: #fff; color: #0a0a0f;
+      }
+      #end-sub { margin-top: 44px; font-weight: 800; font-size: 46px; text-align: center; width: 860px; line-height: 1.2; }
+      #end-handle { margin-top: 36px; font-weight: 500; font-size: 36px; color: rgba(255,255,255,0.75); }
+      #arrow { margin-top: 60px; width: 0; height: 0; border-left: 46px solid transparent; border-right: 46px solid transparent; border-top: 60px solid #fff; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="promo" data-start="0" data-width="1080" data-height="1920" data-duration="20">
+      <div id="blob-a" class="blob"></div>
+      <div id="blob-b" class="blob"></div>
+      <div id="grid"></div>
+
+      <div id="brandbar">
+        <div id="logo"><div id="logo-mark"></div><span data-var-text="brand">sleek.studio</span></div>
+        <div id="pill">Websites + AI</div>
+      </div>
+
+      <div id="headlines">
+        <div id="h1" class="headline"></div>
+        <div id="h2" class="headline"></div>
+        <div id="h3" class="headline"></div>
+      </div>
+
+      <div id="stage">
+        <div id="browser">
+          <div id="browser-top">
+            <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+            <div id="url">yourbusiness.com</div>
+          </div>
+          <div id="site">
+            <div id="site-nav"><div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div></div>
+            <div id="hero-1" class="bar"></div>
+            <div id="hero-2" class="bar"></div>
+            <div id="hero-3" class="bar"></div>
+            <div id="cta-btn">Book now</div>
+          </div>
+          <div id="cursor"></div>
+        </div>
+        <div id="chat">
+          <div id="chat-head">New lead <div id="ai-badge">AI assistant</div></div>
+          <div id="b1" class="bubble in">Hi! Do you have any openings this week?</div>
+          <div id="b2" class="bubble out">Yes! Tuesday at 3:00 PM works. Want me to book it?</div>
+          <div id="b3" class="bubble in">Perfect, book it!</div>
+          <div id="booked"><div id="check"></div>Booked automatically: Tue 3:00 PM</div>
+        </div>
+      </div>
+
+      <div id="chips">
+        <div class="chip">Websites</div>
+        <div class="chip">AI Automations</div>
+        <div class="chip">Local Businesses</div>
+      </div>
+
+      <div id="endcard">
+        <div id="end-logo" data-var-text="brand">sleek.studio</div>
+        <div id="end-cta" data-var-text="cta">Comment SLEEK</div>
+        <div id="end-sub" data-var-text="ctaSub">for part 2 + a free website audit</div>
+        <div id="end-handle" data-var-text="handle">@sleek.studio</div>
+        <div id="arrow"></div>
+      </div>
+    </div>
+
+    <script>
+      const vars = window.__hyperframes.getVariables();
+      const T = Number(document.getElementById("root").dataset.duration);
+      const endAt = Math.max(1, T - vars.endCard);
+
+      // Highlight the last two words of each headline with the brand gradient.
+      function setHeadline(id, text) {
+        const words = String(text).trim().split(/\s+/);
+        const tail = words.splice(Math.max(1, words.length - 2));
+        const el = document.getElementById(id);
+        el.textContent = words.join(" ") + " ";
+        const span = document.createElement("span");
+        span.className = "hl";
+        span.textContent = tail.join(" ");
+        el.appendChild(span);
+      }
+      setHeadline("h1", vars.line1);
+      setHeadline("h2", vars.line2);
+      setHeadline("h3", vars.line3);
+
+      const tl = gsap.timeline({ paused: true, defaults: { ease: "power3.out" } });
+
+      // Ambient drift for the whole duration.
+      tl.fromTo("#blob-a", { x: 0, y: 0 }, { x: 160, y: 120, duration: T, ease: "sine.inOut" }, 0);
+      tl.fromTo("#blob-b", { x: 0, y: 0 }, { x: -140, y: -160, duration: T, ease: "sine.inOut" }, 0);
+      tl.fromTo("#grid", { y: 0 }, { y: 72, duration: T, ease: "none" }, 0);
+
+      // Brand bar.
+      tl.fromTo("#brandbar", { y: -40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5 }, 0.05);
+
+      // Headlines rotate through the promo.
+      const slots = [0.15, endAt * 0.36, endAt * 0.68];
+      ["#h1", "#h2", "#h3"].forEach((id, i) => {
+        tl.fromTo(id, { y: 80, opacity: 0 }, { y: 0, opacity: 1, duration: 0.55 }, slots[i]);
+        if (i < 2) tl.to(id, { y: -70, opacity: 0, duration: 0.35, ease: "power2.in" }, slots[i + 1] - 0.3);
+      });
+
+      // Phase A: a website builds itself.
+      const a = 0.3;
+      tl.fromTo("#stage", { y: 80, opacity: 0, scale: 0.92 }, { y: 0, opacity: 1, scale: 1, duration: 0.7 }, a);
+      tl.fromTo("#site-nav .bar", { scaleX: 0 }, { scaleX: 1, duration: 0.4, stagger: 0.08 }, a + 0.4);
+      tl.fromTo(["#hero-1", "#hero-2", "#hero-3"], { scaleX: 0 }, { scaleX: 1, duration: 0.5, stagger: 0.15 }, a + 0.7);
+      tl.fromTo("#cta-btn", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.5, ease: "back.out(2)" }, a + 1.3);
+      tl.fromTo("#cursor", { x: 260, y: 160, rotation: -30, opacity: 0 }, { x: 0, y: 0, rotation: -30, opacity: 1, duration: 0.8, ease: "power2.inOut" }, a + 1.6);
+      tl.to("#cta-btn", { scale: 0.92, duration: 0.1, yoyo: true, repeat: 1, ease: "power1.inOut" }, a + 2.45);
+
+      // Phase B: the AI books a customer.
+      const b = endAt * 0.5;
+      tl.to("#browser", { opacity: 0, scale: 0.94, duration: 0.4, ease: "power2.in" }, b - 0.2);
+      tl.fromTo("#chat", { opacity: 0, scale: 1.04 }, { opacity: 1, scale: 1, duration: 0.45 }, b + 0.1);
+      const step = Math.min(1.1, (endAt - b - 1) / 4);
+      tl.fromTo("#b1", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35 }, b + 0.4);
+      tl.fromTo("#b2", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35 }, b + 0.4 + step);
+      tl.fromTo("#b3", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35 }, b + 0.4 + step * 2);
+      tl.fromTo("#booked", { scale: 0.8, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.45, ease: "back.out(2)" }, b + 0.4 + step * 3);
+
+      // Chips.
+      tl.fromTo(".chip", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, stagger: 0.12 }, 1.0);
+
+      // End card.
+      tl.fromTo("#endcard", { opacity: 0 }, { opacity: 1, duration: 0.35, ease: "power2.out" }, endAt);
+      tl.fromTo("#end-cta", { scale: 0.6 }, { scale: 1, duration: 0.6, ease: "back.out(2.2)" }, endAt + 0.1);
+      tl.fromTo(["#end-sub", "#end-handle"], { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, stagger: 0.12 }, endAt + 0.35);
+      tl.fromTo("#arrow", { y: 0 }, { y: 24, duration: 0.45, yoyo: true, repeat: 5, ease: "sine.inOut" }, endAt + 0.5);
+
+      window.__timelines["promo"] = tl;
+    </script>
+  </body>
+</html>

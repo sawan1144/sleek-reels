@@ -1,0 +1,17 @@
+{
+    "director":  "Puzzle hook. Cut on the question \"how much did the store actually lose?\" (21s), never reveal the answer; CTA promises the answer.",
+    "clipEnd":  21.2,
+    "captionBand":  [
+                        1405,
+                        1565
+                    ],
+    "script":  "A guy steals a hundred dollars straight out of a store\u0027s cash register. The next day, he walks back into the same store, grabs seventy dollars worth of candy, and pays with that exact same hundred dollar bill. The cashier hands him thirty dollars in change. So how much did the store actually lose? | One thing they lost for sure: every customer who couldn\u0027t find them online. At sleek dot studio, we build websites and AI automations that stop local businesses from leaking money. Comment SLEEK for the answer, and a free website audit.",
+    "highlight":  [
+                      "lose?",
+                      "online.",
+                      "sleek.studio,",
+                      "leaking",
+                      "SLEEK"
+                  ],
+    "cta":  "Comment SLEEK"
+}

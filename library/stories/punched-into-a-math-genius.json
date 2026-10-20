@@ -1,0 +1,34 @@
+{
+    "director":  "Punch made him a math genius. Cut as he starts drawing shapes, before the teaching-the-world payoff.",
+    "segments":  [
+                     [
+                         0,
+                         6.5
+                     ],
+                     [
+                         7.5,
+                         12.5
+                     ],
+                     [
+                         14.5,
+                         19
+                     ],
+                     [
+                         20.5,
+                         24.5
+                     ]
+                 ],
+    "script":  "He got punched in the head so hard he saw a flash of white light, and suddenly his vision changed. Curved objects looked pixelated, and tap water flowed in jagged lines. Everywhere he looked, he saw complex math, even though he used to hate it. Then, with zero training, he started drawing perfect geometric shapes. | Now he designs websites at sleek dot studio. Okay, not really, but our designers are just as obsessed. We build websites and AI automations for local businesses that look this good. Comment SLEEK for a free website audit.",
+    "highlight":  [
+                      "genius",
+                      "math,",
+                      "sleek.studio.",
+                      "obsessed.",
+                      "SLEEK"
+                  ],
+    "captionBand":  [
+                        1405,
+                        1565
+                    ],
+    "cta":  "Comment SLEEK"
+}

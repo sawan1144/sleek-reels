@@ -1,0 +1,33 @@
+{
+    "director":  "Water-in-ear hack. Cut on \"when you lift your hand\" before the water slides out.",
+    "segments":  [
+                     [
+                         0,
+                         6
+                     ],
+                     [
+                         7,
+                         12
+                     ],
+                     [
+                         13,
+                         18
+                     ],
+                     [
+                         20,
+                         23.5
+                     ]
+                 ],
+    "script":  "If you ever get water stuck in your ear, tilt your head so that ear points straight down. Press your palm flat over it to seal it, and gently pump it like a plunger. Every pull creates suction that loosens the water, and gravity pulls it toward the opening. Then, when you lift your hand, | something very satisfying happens. Same thing when a local business finally gets a website that works. At sleek dot studio, we build websites and AI automations that pull customers in. Comment SLEEK for a free website audit.",
+    "highlight":  [
+                      "stuck",
+                      "satisfying",
+                      "sleek.studio,",
+                      "SLEEK"
+                  ],
+    "captionBand":  [
+                        1405,
+                        1565
+                    ],
+    "cta":  "Comment SLEEK"
+}

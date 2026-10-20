@@ -1,0 +1,4 @@
+{
+  "_note": "Format 1 hook spec. 'thing' is what the viewer just watched (used in the voiceover). Optional: 'cutAt' (seconds) to end the hook earlier.",
+  "thing": "a pencil"
+}
