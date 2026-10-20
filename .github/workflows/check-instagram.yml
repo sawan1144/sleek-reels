@@ -1,0 +1,20 @@
+name: Check Instagram
+
+# Confirms IG_ACCESS_TOKEN works by asking Instagram which account it belongs to.
+# Posts nothing.
+
+on:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Dry run
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: node pipeline/post-instagram.mjs --video README.md --caption README.md --dry-run
