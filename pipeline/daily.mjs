@@ -20,12 +20,16 @@ const ORDER = ["story", "hook", "montage"];
 const { values: args } = parseArgs({ options: { format: { type: "string" } } });
 const history = readJson(p("state", "history.json"), []);
 
+// Clips already posted are never used again.
+const posted = new Set(history.filter((h) => h.status === "posted").map((h) => `${h.format}:${h.hook}`));
+
 function clipsFor(format) {
   const dir = p("library", FORMATS[format].dir);
   if (!existsSync(dir)) return [];
   return readdirSync(dir)
     .filter((f) => /\.(mp4|mov|m4v|webm)$/i.test(f) && !f.startsWith("test-"))
     .map((f) => path.parse(f).name)
+    .filter((name) => !posted.has(`${format}:${name}`))
     .filter((name) => FORMATS[format].ready(readJson(path.join(dir, `${name}.json`), null)));
 }
 
@@ -43,12 +47,14 @@ for (let i = 0; i < ORDER.length; i++) {
   }
   if (args.format) break;
 }
-if (!format) throw new Error("No clips with director specs are ready in library/");
+if (!format) {
+  // Every clip has been posted: report it and let the workflow switch itself off.
+  log("daily: no unposted clips left");
+  process.stdout.write(JSON.stringify({ done: true }) + "\n");
+  process.exit(0);
+}
 
-// Least recently used clip (never-used first).
-const lastUsed = new Map();
-history.forEach((h, i) => h.format === format && lastUsed.set(h.hook, i));
-const clip = [...clips].sort((a, b) => (lastUsed.get(a) ?? -1) - (lastUsed.get(b) ?? -1))[0];
+const clip = [...clips].sort()[0];
 log(`daily: ${format} with ${clip}`);
 
 const out = await run("node", [p("pipeline", FORMATS[format].script), "--clip", clip]);

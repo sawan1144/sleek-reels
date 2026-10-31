@@ -2,9 +2,8 @@ name: Daily reel
 
 on:
   schedule:
-    # Two reels a day. GitHub may start scheduled runs 5-30 minutes late.
-    - cron: "30 5 * * *" # 11:00 AM IST
-    - cron: "30 12 * * *" # 6:00 PM IST
+    # Every 3 hours until all clips are used, then the workflow switches itself off.
+    - cron: "30 */3 * * *"
   workflow_dispatch:
     inputs:
       format:
@@ -12,6 +11,7 @@ on:
         required: false
 
 permissions:
+  actions: write
   contents: write
   issues: write
   pages: write
@@ -80,6 +80,12 @@ jobs:
           [ -n "$FORMAT" ] && ARGS+=(--format "$FORMAT")
           META=$(PYTHON=python node pipeline/daily.mjs "${ARGS[@]}")
           echo "$META" | jq .
+          if [ "$(echo "$META" | jq -r '.done // false')" = "true" ]; then
+            echo "All clips posted; switching the schedule off."
+            gh workflow disable "Daily reel" --repo "${{ github.repository }}"
+            echo "done=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           echo "run_id=$(echo "$META" | jq -r .runId)" >> "$GITHUB_OUTPUT"
           echo "reel=$(echo "$META" | jq -r .reel)" >> "$GITHUB_OUTPUT"
           echo "caption=$(echo "$META" | jq -r .captionFile)" >> "$GITHUB_OUTPUT"
@@ -87,11 +93,13 @@ jobs:
           echo "format=$(echo "$META" | jq -r .format)" >> "$GITHUB_OUTPUT"
 
       - name: Save reel as a release
+        if: steps.reel.outputs.done != 'true'
         run: |
           gh release create "reel-${{ steps.reel.outputs.run_id }}" "${{ steps.reel.outputs.reel }}" \
             --prerelease --title "Reel ${{ steps.reel.outputs.run_id }}" --notes-file "${{ steps.reel.outputs.caption }}"
 
       - name: Open review issue (approve mode)
+        if: steps.reel.outputs.done != 'true'
         run: |
           MODE=$(jq -r '.mode' config/settings.json)
           if [ "$MODE" != "approve" ]; then exit 0; fi
@@ -117,6 +125,7 @@ jobs:
           gh issue create --title "Reel ready: ${{ steps.reel.outputs.run_id }}" --body-file issue.md --label review
 
       - name: Check posting mode
+        if: steps.reel.outputs.done != 'true'
         id: mode
         run: echo "auto=$([ "$(jq -r '.mode' config/settings.json)" = "auto" ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
 
@@ -152,6 +161,7 @@ jobs:
           node pipeline/mark-posted.mjs "${{ steps.reel.outputs.run_id }}" "$(echo "$RESULT" | jq -r .permalink)"
 
       - name: Save history and generated sound effects
+        if: steps.reel.outputs.done != 'true'
         run: |
           git config user.name "reel-bot"
           git config user.email "reel-bot@users.noreply.github.com"
