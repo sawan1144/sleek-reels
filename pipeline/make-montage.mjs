@@ -26,8 +26,9 @@ if (!args.clip) throw new Error("Usage: --clip <name>");
 
 const { brand, settings } = loadConfig();
 const { fps, width, height } = settings.video;
-const clipFile = p("library", "random", `${args.clip}.mp4`);
-if (!existsSync(clipFile)) throw new Error(`Need library/random/${args.clip}.mp4`);
+// Random clips can be .mp4 or .mov.
+const clipFile = [".mp4", ".mov", ".m4v", ".webm"].map((ext) => p("library", "random", `${args.clip}${ext}`)).find(existsSync);
+if (!clipFile) throw new Error(`Need library/random/${args.clip} (.mp4 or .mov)`);
 const spec = readJson(p("library", "random", `${args.clip}.json`), {});
 
 const runId = new Date().toISOString().replace(/[:.]/g, "-").slice(0, 19);
