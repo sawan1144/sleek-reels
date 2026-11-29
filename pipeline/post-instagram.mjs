@@ -17,6 +17,8 @@ const { values: args } = parseArgs({
     // Instagram downloads the file itself (direct uploads are rejected).
     "video-url": { type: "string" },
     caption: { type: "string" },
+    // Trial reel: shown to non-followers first. MANUAL = you share it from the app; SS_PERFORMANCE = auto-shared if it does well.
+    trial: { type: "string" },
     "dry-run": { type: "boolean", default: false },
   },
 });
@@ -49,13 +51,18 @@ if (args["dry-run"]) {
   process.exit(0);
 }
 
+const reelOpts = args.trial
+  ? { trial_params: JSON.stringify({ graduation_strategy: args.trial.toUpperCase() }) }
+  : { share_to_feed: "true" };
+if (args.trial) log(`trial reel (graduation: ${args.trial.toUpperCase()})`);
+
 let container;
 if (args["video-url"]) {
   // 1. Instagram fetches the video from a public URL.
   container = await call("POST", `${API}/${userId}/media`, {
     media_type: "REELS",
     video_url: args["video-url"],
-    share_to_feed: "true",
+    ...reelOpts,
     caption,
   });
   log(`container ${container.id} (fetching ${args["video-url"]})`);
@@ -64,7 +71,7 @@ if (args["video-url"]) {
   container = await call("POST", `${API}/${userId}/media`, {
     media_type: "REELS",
     upload_type: "resumable",
-    share_to_feed: "true",
+    ...reelOpts,
     caption,
   });
   log(`container ${container.id}`);

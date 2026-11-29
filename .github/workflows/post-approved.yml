@@ -63,7 +63,10 @@ jobs:
             [ "$(curl -s -o /dev/null -w '%{http_code}' "$URL")" = "200" ] && break
             sleep 5
           done
-          RESULT=$(node pipeline/post-instagram.mjs --video post/reel.mp4 --video-url "$URL" --caption post/caption.txt)
+          # An issue labelled "trial" posts as an Instagram trial reel (non-followers first, auto-shared if it performs).
+          TRIAL=""
+          if [ "${{ contains(github.event.issue.labels.*.name, 'trial') }}" = "true" ]; then TRIAL="--trial SS_PERFORMANCE"; fi
+          RESULT=$(node pipeline/post-instagram.mjs --video post/reel.mp4 --video-url "$URL" --caption post/caption.txt $TRIAL)
           echo "permalink=$(echo "$RESULT" | jq -r .permalink)" >> "$GITHUB_OUTPUT"
 
       - name: Report and record
