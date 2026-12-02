@@ -1,0 +1,25 @@
+name: Reel stats
+
+# Read-only: pulls views, watch time, shares, saves and comments for recent reels into an artifact. Posts nothing.
+
+on:
+  workflow_dispatch:
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Pull stats
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: node pipeline/reel-stats.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reel-stats
+          path: reel-stats.json
+          retention-days: 7
