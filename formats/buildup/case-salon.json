@@ -1,0 +1,382 @@
+{
+  "id": "case-salon",
+  "composition": "Case",
+  "beats": [
+    {
+      "id": "hook",
+      "say": "[mysteriously] Every month, forty customers vanish from this salon. Today, we find out where."
+    },
+    {
+      "id": "setup",
+      "say": "Meet Rosa. Best haircuts in town. But every Thursday? Empty chairs."
+    },
+    {
+      "id": "clue1",
+      "say": "Clue one. Someone searches hair salon near me. Rosa's on page three. Nobody goes to page three."
+    },
+    {
+      "id": "clue2",
+      "say": "Clue two. They ask ChatGPT instead. Rosa? Not even mentioned."
+    },
+    {
+      "id": "clue3",
+      "say": "Clue three. They finally find her website. On a phone? Tiny text, broken buttons. Gone in five seconds."
+    },
+    {
+      "id": "clue4",
+      "say": "Clue four. Ten PM. Someone wants to book. Nobody answers."
+    },
+    {
+      "id": "reveal",
+      "say": "[whispers] The customers didn't vanish. They just couldn't find her."
+    },
+    {
+      "id": "fix",
+      "say": "[excited] So we fixed it. SEO, so she's top three for near me. AI search, so ChatGPT recommends her. A fast new website. And an AI assistant that books appointments all night."
+    },
+    {
+      "id": "result",
+      "say": "[laughs] Next Thursday? Fully booked."
+    },
+    {
+      "id": "close",
+      "say": "Case closed."
+    },
+    {
+      "id": "cta",
+      "say": "Missing customers too? Comment CLUE."
+    }
+  ],
+  "you": "ROSA'S SALON",
+  "rival": "",
+  "domain": "rosassalon.com",
+  "cta": "Comment CLUE",
+  "tagline": "SEO + websites + AI that get you found",
+  "music": "light-1",
+  "targetRate": 3.4,
+  "voice": {
+    "take": 3
+  },
+  "sfx": [
+    {
+      "src": "premium/granular-1.wav",
+      "dt": -0.2,
+      "vol": 0.3,
+      "beat": "hook"
+    },
+    {
+      "src": "tick",
+      "dt": 0.0,
+      "vol": 0.35,
+      "word": "month"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "forty"
+    },
+    {
+      "src": "poof",
+      "dt": -0.05,
+      "vol": 0.55,
+      "word": "vanish"
+    },
+    {
+      "src": "poof",
+      "dt": 0.15,
+      "vol": 0.5,
+      "word": "vanish"
+    },
+    {
+      "src": "poof",
+      "dt": 0.3,
+      "vol": 0.45,
+      "word": "vanish"
+    },
+    {
+      "src": "poof",
+      "dt": 0.45,
+      "vol": 0.45,
+      "word": "vanish"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.2,
+      "vol": 0.5,
+      "word": "today"
+    },
+    {
+      "src": "riser",
+      "dt": -0.4,
+      "vol": 0.3,
+      "word": "find"
+    },
+    {
+      "src": "stamp",
+      "dt": -0.05,
+      "vol": 0.55,
+      "word": "where"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.15,
+      "vol": 0.45,
+      "beat": "setup"
+    },
+    {
+      "src": "pop",
+      "dt": 0.0,
+      "vol": 0.45,
+      "word": "meet"
+    },
+    {
+      "src": "sparkle",
+      "dt": 0.0,
+      "vol": 0.35,
+      "word": "best"
+    },
+    {
+      "src": "tick",
+      "dt": 0.0,
+      "vol": 0.35,
+      "word": "thursday"
+    },
+    {
+      "src": "crickets",
+      "dt": -0.05,
+      "vol": 0.5,
+      "word": "empty"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.1,
+      "vol": 0.4,
+      "beat": "clue1"
+    },
+    {
+      "src": "typing",
+      "dt": 0.0,
+      "vol": 0.45,
+      "word": "searches"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.05,
+      "vol": 0.35,
+      "word": "page",
+      "after": "clue1"
+    },
+    {
+      "src": "buzz",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "three",
+      "after": "clue1"
+    },
+    {
+      "src": "thumbtack",
+      "dt": 1.6,
+      "vol": 0.6,
+      "word": "three",
+      "after": "clue1"
+    },
+    {
+      "src": "typing",
+      "dt": 0.0,
+      "vol": 0.4,
+      "word": "ask"
+    },
+    {
+      "src": "sparkle",
+      "dt": 0.0,
+      "vol": 0.35,
+      "word": "instead"
+    },
+    {
+      "src": "buzz",
+      "dt": -0.05,
+      "vol": 0.5,
+      "word": "mentioned"
+    },
+    {
+      "src": "thumbtack",
+      "dt": 0.15,
+      "vol": 0.6,
+      "word": "mentioned"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.4,
+      "word": "website",
+      "after": "clue3"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.4,
+      "word": "tiny"
+    },
+    {
+      "src": "glitch",
+      "dt": -0.05,
+      "vol": 0.5,
+      "word": "broken"
+    },
+    {
+      "src": "tick",
+      "dt": 0.0,
+      "vol": 0.4,
+      "word": "gone"
+    },
+    {
+      "src": "swoosh",
+      "dt": 0.1,
+      "vol": 0.45,
+      "word": "seconds"
+    },
+    {
+      "src": "thumbtack",
+      "dt": 0.15,
+      "vol": 0.6,
+      "word": "seconds"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.2,
+      "vol": 0.45,
+      "beat": "clue4"
+    },
+    {
+      "src": "ring",
+      "dt": 0.1,
+      "vol": 0.4,
+      "word": "ten"
+    },
+    {
+      "src": "buzz",
+      "dt": -0.05,
+      "vol": 0.5,
+      "word": "answers"
+    },
+    {
+      "src": "swoosh",
+      "dt": 0.3,
+      "vol": 0.4,
+      "word": "answers"
+    },
+    {
+      "src": "thumbtack",
+      "dt": 0.55,
+      "vol": 0.6,
+      "word": "answers"
+    },
+    {
+      "src": "riser",
+      "dt": -0.3,
+      "vol": 0.35,
+      "beat": "reveal"
+    },
+    {
+      "src": "hit",
+      "dt": -0.1,
+      "vol": 0.55,
+      "word": "find",
+      "after": "reveal"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.1,
+      "vol": 0.35,
+      "beat": "fix"
+    },
+    {
+      "src": "stamp",
+      "dt": -0.03,
+      "vol": 0.5,
+      "word": "seo"
+    },
+    {
+      "src": "stamp",
+      "dt": -0.03,
+      "vol": 0.5,
+      "word": "ai",
+      "after": "fix"
+    },
+    {
+      "src": "stamp",
+      "dt": -0.03,
+      "vol": 0.5,
+      "word": "fast"
+    },
+    {
+      "src": "stamp",
+      "dt": -0.03,
+      "vol": 0.5,
+      "word": "assistant",
+      "after": "fix"
+    },
+    {
+      "src": "robot",
+      "dt": 0.15,
+      "vol": 0.4,
+      "word": "assistant",
+      "after": "fix"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.2,
+      "vol": 0.45,
+      "beat": "result"
+    },
+    {
+      "src": "pop",
+      "dt": 0.0,
+      "vol": 0.4,
+      "word": "next"
+    },
+    {
+      "src": "crowd",
+      "dt": 0.2,
+      "vol": 0.4,
+      "word": "next"
+    },
+    {
+      "src": "premium/ui-approve.wav",
+      "dt": -0.05,
+      "vol": 0.6,
+      "word": "booked"
+    },
+    {
+      "src": "cash",
+      "dt": 0.2,
+      "vol": 0.45,
+      "word": "booked"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.15,
+      "vol": 0.45,
+      "beat": "close"
+    },
+    {
+      "src": "stamp",
+      "dt": -0.05,
+      "vol": 0.65,
+      "word": "closed"
+    },
+    {
+      "src": "boom",
+      "dt": -0.05,
+      "vol": 0.35,
+      "word": "closed"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.1,
+      "vol": 0.35,
+      "beat": "cta"
+    }
+  ]
+}

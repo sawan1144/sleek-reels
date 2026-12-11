@@ -1,0 +1,335 @@
+{
+  "id": "path-paper",
+  "composition": "PaperPath",
+  "beats": [
+    {
+      "id": "hook",
+      "say": "[curious] Your customers don't choose your competitor. Their brain just walks a path."
+    },
+    {
+      "id": "field",
+      "say": "Picture it as a field of tall grass."
+    },
+    {
+      "id": "first",
+      "say": "The first time they need a dentist, it's hard. Search. Compare. Call."
+    },
+    {
+      "id": "again",
+      "say": "Next time? Easier. The grass bends."
+    },
+    {
+      "id": "path",
+      "say": "By the fifth time, it's a path. They don't even think."
+    },
+    {
+      "id": "twist",
+      "say": "[whispers] And right now, that path leads to your competitor."
+    },
+    {
+      "id": "why",
+      "say": "He showed up first. On Google. In ChatGPT. With a website that answered at midnight."
+    },
+    {
+      "id": "turn",
+      "say": "[excited] So don't fight the path. Cut a new one."
+    },
+    {
+      "id": "fix",
+      "say": "SEO, so you're found first. AI search, so ChatGPT says your name. And a website with an AI assistant that books them instantly."
+    },
+    {
+      "id": "widen",
+      "say": "Every visit widens your path."
+    },
+    {
+      "id": "close",
+      "say": "Until one day... they don't search. They just walk to you."
+    },
+    {
+      "id": "cta",
+      "say": "Want to cut your path? Comment PATH."
+    }
+  ],
+  "you": "BRIGHT SMILE DENTAL",
+  "rival": "CITY DENTAL",
+  "domain": "brightsmile.com",
+  "cta": "Comment PATH",
+  "tagline": "SEO + websites + AI that win the habit",
+  "music": "light-1",
+  "targetRate": 3.4,
+  "voice": {
+    "take": 2
+  },
+  "sfx": [
+    {
+      "src": "wind",
+      "dt": -0.3,
+      "vol": 0.3,
+      "beat": "hook"
+    },
+    {
+      "src": "wings",
+      "dt": -0.1,
+      "vol": 0.45,
+      "word": "customers"
+    },
+    {
+      "src": "fold",
+      "dt": -0.1,
+      "vol": 0.6,
+      "word": "competitor"
+    },
+    {
+      "src": "fold",
+      "dt": -0.1,
+      "vol": 0.55,
+      "word": "brain"
+    },
+    {
+      "src": "pop",
+      "dt": 0.0,
+      "vol": 0.35,
+      "word": "brain"
+    },
+    {
+      "src": "swoosh",
+      "dt": 0.0,
+      "vol": 0.4,
+      "word": "walks"
+    },
+    {
+      "src": "premium/whoosh-deep-1.wav",
+      "dt": -0.3,
+      "vol": 0.5,
+      "beat": "field"
+    },
+    {
+      "src": "fold",
+      "dt": 0.0,
+      "vol": 0.45,
+      "word": "field"
+    },
+    {
+      "src": "rustle",
+      "dt": 0.0,
+      "vol": 0.45,
+      "word": "tall"
+    },
+    {
+      "src": "wind",
+      "dt": 0.0,
+      "vol": 0.25,
+      "word": "grass"
+    },
+    {
+      "src": "grasssteps",
+      "dt": 0.0,
+      "vol": 0.5,
+      "beat": "first"
+    },
+    {
+      "src": "rustle",
+      "dt": -0.05,
+      "vol": 0.55,
+      "word": "hard"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "search",
+      "after": "first"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "compare"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "call"
+    },
+    {
+      "src": "grasssteps",
+      "dt": 0.0,
+      "vol": 0.45,
+      "beat": "again"
+    },
+    {
+      "src": "rustle",
+      "dt": -0.1,
+      "vol": 0.5,
+      "word": "bends"
+    },
+    {
+      "src": "grasssteps",
+      "dt": 0.0,
+      "vol": 0.45,
+      "beat": "path"
+    },
+    {
+      "src": "chime",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "path",
+      "after": "path"
+    },
+    {
+      "src": "pop",
+      "dt": 0.0,
+      "vol": 0.4,
+      "word": "think"
+    },
+    {
+      "src": "riser",
+      "dt": -0.3,
+      "vol": 0.35,
+      "beat": "twist"
+    },
+    {
+      "src": "gong",
+      "dt": -0.05,
+      "vol": 0.5,
+      "word": "competitor",
+      "after": "twist"
+    },
+    {
+      "src": "fold",
+      "dt": -0.1,
+      "vol": 0.55,
+      "word": "google"
+    },
+    {
+      "src": "fold",
+      "dt": -0.1,
+      "vol": 0.55,
+      "word": "chatgpt",
+      "after": "why"
+    },
+    {
+      "src": "sparkle",
+      "dt": 0.0,
+      "vol": 0.3,
+      "word": "chatgpt",
+      "after": "why"
+    },
+    {
+      "src": "fold",
+      "dt": -0.1,
+      "vol": 0.55,
+      "word": "midnight"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.15,
+      "vol": 0.45,
+      "beat": "turn"
+    },
+    {
+      "src": "snip",
+      "dt": -0.05,
+      "vol": 0.65,
+      "word": "cut"
+    },
+    {
+      "src": "snip",
+      "dt": 0.0,
+      "vol": 0.55,
+      "word": "one",
+      "after": "turn"
+    },
+    {
+      "src": "fold",
+      "dt": 0.3,
+      "vol": 0.5,
+      "word": "one",
+      "after": "turn"
+    },
+    {
+      "src": "fold",
+      "dt": -0.1,
+      "vol": 0.55,
+      "word": "seo"
+    },
+    {
+      "src": "ding",
+      "dt": -0.05,
+      "vol": 0.4,
+      "word": "found"
+    },
+    {
+      "src": "fold",
+      "dt": -0.1,
+      "vol": 0.55,
+      "word": "ai",
+      "after": "fix"
+    },
+    {
+      "src": "sparkle",
+      "dt": -0.05,
+      "vol": 0.35,
+      "word": "name"
+    },
+    {
+      "src": "fold",
+      "dt": -0.1,
+      "vol": 0.55,
+      "word": "assistant",
+      "after": "fix"
+    },
+    {
+      "src": "premium/ui-approve.wav",
+      "dt": -0.05,
+      "vol": 0.5,
+      "word": "instantly"
+    },
+    {
+      "src": "grasssteps",
+      "dt": 0.0,
+      "vol": 0.45,
+      "beat": "widen"
+    },
+    {
+      "src": "chime",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "widens"
+    },
+    {
+      "src": "wings",
+      "dt": -0.1,
+      "vol": 0.45,
+      "word": "until"
+    },
+    {
+      "src": "wind",
+      "dt": 0.0,
+      "vol": 0.25,
+      "word": "day"
+    },
+    {
+      "src": "grasssteps",
+      "dt": -0.3,
+      "vol": 0.45,
+      "word": "walk",
+      "after": "close"
+    },
+    {
+      "src": "gong",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "you",
+      "after": "close"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.1,
+      "vol": 0.35,
+      "beat": "cta"
+    }
+  ]
+}

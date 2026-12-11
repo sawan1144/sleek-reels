@@ -1,0 +1,380 @@
+{
+  "id": "heat-hvac",
+  "composition": "Heat",
+  "beats": [
+    {
+      "id": "hook",
+      "say": "[curious] This HVAC guy keeps the whole town warm... but his business is freezing."
+    },
+    {
+      "id": "setup",
+      "say": "[playfully] Meet Tony. Fifteen years. Best furnace guy in town."
+    },
+    {
+      "id": "check",
+      "say": "Here's what's freezing him out. Count how many you have."
+    },
+    {
+      "id": "cold1",
+      "say": "One. A furnace dies at eleven PM. They call Tony. Voicemail. Minus six hundred dollars."
+    },
+    {
+      "id": "cold2",
+      "say": "Two. They google heating repair near me. Tony's on page three. Minus nine hundred."
+    },
+    {
+      "id": "cold3",
+      "say": "Three. They ask ChatGPT. It recommends someone else. Minus twelve hundred."
+    },
+    {
+      "id": "total",
+      "say": "[sighs] Every winter? Thirty thousand dollars. Gone cold."
+    },
+    {
+      "id": "turn",
+      "say": "[whispers] So we turned up the heat."
+    },
+    {
+      "id": "fix",
+      "say": "[excited] SEO, so he's top three for near me. AI search, so ChatGPT says his name. And an AI assistant that answers at midnight."
+    },
+    {
+      "id": "result",
+      "say": "Eleven PM. Furnace dies. Booked in thirty seconds."
+    },
+    {
+      "id": "close",
+      "say": "[laughs] Same Tony. Same winter. Fully booked."
+    },
+    {
+      "id": "cta",
+      "say": "How many did you count? Comment HEAT, and we'll fix yours."
+    }
+  ],
+  "you": "TONY'S HEATING",
+  "rival": "",
+  "domain": "tonysheating.com",
+  "cta": "Comment HEAT",
+  "tagline": "SEO + websites + AI that keep you booked",
+  "music": "light-1",
+  "targetRate": 3.4,
+  "voice": {
+    "take": 0
+  },
+  "sfx": [
+    {
+      "src": "wind",
+      "dt": -0.3,
+      "vol": 0.25,
+      "beat": "hook"
+    },
+    {
+      "src": "fire",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "warm"
+    },
+    {
+      "src": "chime",
+      "dt": 0.0,
+      "vol": 0.3,
+      "word": "warm"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.2,
+      "vol": 0.5,
+      "word": "but"
+    },
+    {
+      "src": "freezeup",
+      "dt": -0.1,
+      "vol": 0.6,
+      "word": "freezing"
+    },
+    {
+      "src": "hit",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "freezing"
+    },
+    {
+      "src": "pop",
+      "dt": 0.0,
+      "vol": 0.45,
+      "word": "meet"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.4,
+      "word": "fifteen"
+    },
+    {
+      "src": "ding",
+      "dt": -0.05,
+      "vol": 0.4,
+      "word": "best"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.15,
+      "vol": 0.4,
+      "beat": "check"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.5,
+      "word": "count"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.2,
+      "vol": 0.45,
+      "beat": "cold1"
+    },
+    {
+      "src": "furnaceoff",
+      "dt": -0.1,
+      "vol": 0.55,
+      "word": "dies"
+    },
+    {
+      "src": "tick",
+      "dt": 0.0,
+      "vol": 0.35,
+      "word": "eleven"
+    },
+    {
+      "src": "ring",
+      "dt": 0.1,
+      "vol": 0.4,
+      "word": "call",
+      "after": "cold1"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.3,
+      "vol": 0.45,
+      "word": "voicemail"
+    },
+    {
+      "src": "buzz",
+      "dt": -0.05,
+      "vol": 0.55,
+      "word": "voicemail"
+    },
+    {
+      "src": "freezeup",
+      "dt": -0.05,
+      "vol": 0.5,
+      "word": "minus",
+      "after": "cold1"
+    },
+    {
+      "src": "cash",
+      "dt": 0.1,
+      "vol": 0.25,
+      "word": "minus",
+      "after": "cold1"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.15,
+      "vol": 0.4,
+      "beat": "cold2"
+    },
+    {
+      "src": "typing",
+      "dt": 0.0,
+      "vol": 0.45,
+      "word": "google"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.05,
+      "vol": 0.35,
+      "word": "page"
+    },
+    {
+      "src": "buzz",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "three",
+      "after": "cold2"
+    },
+    {
+      "src": "freezeup",
+      "dt": -0.05,
+      "vol": 0.5,
+      "word": "minus",
+      "after": "cold2"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.15,
+      "vol": 0.4,
+      "beat": "cold3"
+    },
+    {
+      "src": "typing",
+      "dt": 0.0,
+      "vol": 0.4,
+      "word": "ask"
+    },
+    {
+      "src": "sparkle",
+      "dt": -0.1,
+      "vol": 0.35,
+      "word": "recommends"
+    },
+    {
+      "src": "buzz",
+      "dt": -0.05,
+      "vol": 0.5,
+      "word": "else"
+    },
+    {
+      "src": "freezeup",
+      "dt": -0.05,
+      "vol": 0.5,
+      "word": "minus",
+      "after": "cold3"
+    },
+    {
+      "src": "tick",
+      "dt": -0.2,
+      "vol": 0.45,
+      "word": "thirty",
+      "after": "total"
+    },
+    {
+      "src": "sadhorn",
+      "dt": -0.05,
+      "vol": 0.4,
+      "word": "cold",
+      "after": "total"
+    },
+    {
+      "src": "stamp",
+      "dt": 0.0,
+      "vol": 0.5,
+      "word": "cold",
+      "after": "total"
+    },
+    {
+      "src": "riser",
+      "dt": -0.3,
+      "vol": 0.35,
+      "beat": "turn"
+    },
+    {
+      "src": "dial",
+      "dt": -0.3,
+      "vol": 0.6,
+      "word": "heat",
+      "after": "turn"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.1,
+      "vol": 0.35,
+      "beat": "fix"
+    },
+    {
+      "src": "thaw",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "seo"
+    },
+    {
+      "src": "pop",
+      "dt": -0.08,
+      "vol": 0.5,
+      "word": "seo"
+    },
+    {
+      "src": "pop",
+      "dt": -0.08,
+      "vol": 0.5,
+      "word": "ai",
+      "after": "fix"
+    },
+    {
+      "src": "sparkle",
+      "dt": 0.0,
+      "vol": 0.35,
+      "word": "says"
+    },
+    {
+      "src": "robot",
+      "dt": -0.05,
+      "vol": 0.4,
+      "word": "assistant"
+    },
+    {
+      "src": "thaw",
+      "dt": 0.0,
+      "vol": 0.4,
+      "word": "answers"
+    },
+    {
+      "src": "chime",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "midnight"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.2,
+      "vol": 0.45,
+      "beat": "result"
+    },
+    {
+      "src": "furnaceoff",
+      "dt": -0.1,
+      "vol": 0.4,
+      "word": "dies",
+      "after": "result"
+    },
+    {
+      "src": "premium/ui-approve.wav",
+      "dt": -0.05,
+      "vol": 0.6,
+      "word": "booked",
+      "after": "result"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.2,
+      "vol": 0.45,
+      "beat": "close"
+    },
+    {
+      "src": "fire",
+      "dt": 0.0,
+      "vol": 0.4,
+      "word": "same",
+      "after": "close"
+    },
+    {
+      "src": "cash",
+      "dt": -0.05,
+      "vol": 0.5,
+      "word": "fully"
+    },
+    {
+      "src": "stamp",
+      "dt": 0.0,
+      "vol": 0.5,
+      "word": "fully"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.1,
+      "vol": 0.35,
+      "beat": "cta"
+    }
+  ]
+}

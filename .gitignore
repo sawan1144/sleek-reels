@@ -8,6 +8,7 @@ cache/
 post/
 issue.md
 .env
+.secrets/
 *.log
 
 # Clips come from Google Drive; only the director specs (.json) are committed.

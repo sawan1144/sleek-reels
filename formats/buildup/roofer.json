@@ -1,0 +1,54 @@
+{
+  "id": "roofer",
+  "beats": [
+    {
+      "id": "hook",
+      "say": "[excited] So... you started a roofing company!"
+    },
+    {
+      "id": "first",
+      "say": "First homeowner called. You fixed the leak, and boom [chuckles] you got paid."
+    },
+    {
+      "id": "storm",
+      "say": "[gasps] Then storm season hit, and everyone called at once!"
+    },
+    {
+      "id": "hire",
+      "say": "[playfully] So you hired someone to answer the phone."
+    },
+    {
+      "id": "night",
+      "say": "[sighs] But they clock out at five... leaks don't."
+    },
+    {
+      "id": "online",
+      "say": "[excited] So you put your business online!"
+    },
+    {
+      "id": "google",
+      "say": "[whispers] Now a homeowner with a leak finds you on Google, at midnight..."
+    },
+    {
+      "id": "quote",
+      "say": "[curious] sees your photos, your reviews... [happy] and books an inspection!"
+    },
+    {
+      "id": "wake",
+      "say": "[laughs] You wake up to five new jobs!"
+    },
+    {
+      "id": "end",
+      "say": "[proudly] Congrats! You just built a website."
+    }
+  ],
+  "business": "RIDGE ROOFING",
+  "domain": "ridgeroofing.com",
+  "cta": "Comment ROOF",
+  "tagline": "Websites that win the job",
+  "music": "light-1",
+  "voice": {
+    "take": 1
+  },
+  "tempo": 1.15
+}

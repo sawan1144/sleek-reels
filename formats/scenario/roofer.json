@@ -1,0 +1,19 @@
+{
+  "_note": "Scenario reel script. Each beat is one line of voiceover; scenes key off the beat ids.",
+  "id": "roofer-two-roofers",
+  "niche": "roofer",
+  "beats": [
+    { "id": "hook", "say": "Same storm. Two roofers." },
+    { "id": "search", "say": "One homeowner with a leak, searching at 10 PM." },
+    { "id": "a", "say": "Roofer A? A Facebook page. Last post, 2022." },
+    { "id": "call", "say": "She calls. Voicemail." },
+    { "id": "b", "say": "Roofer B? A website. Free quote in thirty seconds." },
+    { "id": "book", "say": "She books Tuesday, 9 AM." },
+    { "id": "pay", "say": "Same skills. An eight thousand dollar job." },
+    { "id": "diff", "say": "The difference? A website." }
+  ],
+  "highlight": ["storm.", "roofers.", "Voicemail.", "website.", "thirty", "seconds.", "eight", "thousand", "difference?"],
+  "cta": "Comment ROOF",
+  "tagline": "Websites that win the job",
+  "music": "light-1"
+}

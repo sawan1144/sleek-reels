@@ -1,0 +1,394 @@
+{
+  "id": "garage-built",
+  "composition": "Garage",
+  "beats": [
+    {
+      "id": "open",
+      "say": "[playfully] You opened a garage. First customer rolls in. You fix his brakes, he drives off happy."
+    },
+    {
+      "id": "rush",
+      "say": "Then word spreads, and everyone shows up at once."
+    },
+    {
+      "id": "phone",
+      "say": "Now the phone rings while you're under a car. Half the calls go to voicemail."
+    },
+    {
+      "id": "site",
+      "say": "So you put up a website. Prices, photos, reviews. Fewer calls."
+    },
+    {
+      "id": "same",
+      "say": "But people still call with the same five questions."
+    },
+    {
+      "id": "bot",
+      "say": "So you add an AI assistant that answers them, even at midnight."
+    },
+    {
+      "id": "book",
+      "say": "Then it starts booking jobs straight into your calendar."
+    },
+    {
+      "id": "reviews",
+      "say": "Happy customers leave reviews, so Google puts you first."
+    },
+    {
+      "id": "end",
+      "say": "Now you just fix cars. Everything else runs itself."
+    },
+    {
+      "id": "congrats",
+      "say": "[excited] Congrats, you just built a Sleek Studio website."
+    },
+    {
+      "id": "cta",
+      "say": "Want one? Comment GARAGE."
+    }
+  ],
+  "you": "RED LINE AUTO",
+  "rival": "",
+  "domain": "redlineauto.com",
+  "cta": "Comment GARAGE",
+  "tagline": "Websites + AI that run the front desk",
+  "music": "light-1",
+  "targetRate": 3.4,
+  "voice": {
+    "take": 0
+  },
+  "sfx": [
+    {
+      "src": "garagedoor",
+      "dt": -0.1,
+      "vol": 0.55,
+      "word": "opened"
+    },
+    {
+      "src": "premium/whoosh-deep-1.wav",
+      "dt": 0.0,
+      "vol": 0.4,
+      "word": "garage",
+      "after": "open"
+    },
+    {
+      "src": "sparkle",
+      "dt": 0.1,
+      "vol": 0.3,
+      "word": "garage",
+      "after": "open"
+    },
+    {
+      "src": "engine",
+      "dt": -0.3,
+      "vol": 0.45,
+      "word": "rolls"
+    },
+    {
+      "src": "ratchet",
+      "dt": 0.0,
+      "vol": 0.5,
+      "word": "fix",
+      "after": "open"
+    },
+    {
+      "src": "impact",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "brakes"
+    },
+    {
+      "src": "engine",
+      "dt": -0.1,
+      "vol": 0.35,
+      "word": "drives"
+    },
+    {
+      "src": "horn",
+      "dt": 0.1,
+      "vol": 0.4,
+      "word": "happy"
+    },
+    {
+      "src": "pop",
+      "dt": 0.0,
+      "vol": 0.35,
+      "word": "happy"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.1,
+      "vol": 0.4,
+      "word": "word"
+    },
+    {
+      "src": "crowd",
+      "dt": -0.1,
+      "vol": 0.5,
+      "word": "everyone"
+    },
+    {
+      "src": "steps",
+      "dt": 0.2,
+      "vol": 0.4,
+      "word": "everyone"
+    },
+    {
+      "src": "hit",
+      "dt": -0.05,
+      "vol": 0.4,
+      "word": "once"
+    },
+    {
+      "src": "ring",
+      "dt": -0.05,
+      "vol": 0.5,
+      "word": "rings"
+    },
+    {
+      "src": "ratchet",
+      "dt": 0.0,
+      "vol": 0.35,
+      "word": "under"
+    },
+    {
+      "src": "ring",
+      "dt": 0.0,
+      "vol": 0.35,
+      "word": "half"
+    },
+    {
+      "src": "buzz",
+      "dt": -0.05,
+      "vol": 0.5,
+      "word": "voicemail"
+    },
+    {
+      "src": "stamp",
+      "dt": 0.0,
+      "vol": 0.4,
+      "word": "voicemail"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.1,
+      "vol": 0.4,
+      "beat": "site"
+    },
+    {
+      "src": "premium/ui-approve.wav",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "website"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.35,
+      "word": "prices"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.35,
+      "word": "photos"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.35,
+      "word": "reviews",
+      "after": "site"
+    },
+    {
+      "src": "chime",
+      "dt": 0.0,
+      "vol": 0.3,
+      "word": "fewer"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.1,
+      "vol": 0.4,
+      "beat": "same"
+    },
+    {
+      "src": "pop",
+      "dt": -0.2,
+      "vol": 0.35,
+      "word": "five"
+    },
+    {
+      "src": "pop",
+      "dt": 0.0,
+      "vol": 0.35,
+      "word": "five"
+    },
+    {
+      "src": "pop",
+      "dt": 0.15,
+      "vol": 0.35,
+      "word": "five"
+    },
+    {
+      "src": "pop",
+      "dt": 0.0,
+      "vol": 0.35,
+      "word": "questions"
+    },
+    {
+      "src": "pop",
+      "dt": 0.15,
+      "vol": 0.35,
+      "word": "questions"
+    },
+    {
+      "src": "premium/transform-2.wav",
+      "dt": -0.1,
+      "vol": 0.5,
+      "word": "assistant"
+    },
+    {
+      "src": "robot",
+      "dt": 0.2,
+      "vol": 0.45,
+      "word": "assistant"
+    },
+    {
+      "src": "ding",
+      "dt": 0.0,
+      "vol": 0.35,
+      "word": "answers"
+    },
+    {
+      "src": "ding",
+      "dt": 0.15,
+      "vol": 0.3,
+      "word": "answers"
+    },
+    {
+      "src": "ding",
+      "dt": 0.3,
+      "vol": 0.3,
+      "word": "answers"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.35,
+      "vol": 0.55,
+      "word": "midnight"
+    },
+    {
+      "src": "crickets",
+      "dt": 0.1,
+      "vol": 0.3,
+      "word": "midnight"
+    },
+    {
+      "src": "typing",
+      "dt": 0.3,
+      "vol": 0.3,
+      "word": "midnight"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.35,
+      "vol": 0.55,
+      "beat": "book"
+    },
+    {
+      "src": "premium/ui-approve.wav",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "booking"
+    },
+    {
+      "src": "tap",
+      "dt": 0.0,
+      "vol": 0.4,
+      "word": "calendar"
+    },
+    {
+      "src": "tap",
+      "dt": 0.15,
+      "vol": 0.35,
+      "word": "calendar"
+    },
+    {
+      "src": "tap",
+      "dt": 0.3,
+      "vol": 0.35,
+      "word": "calendar"
+    },
+    {
+      "src": "sparkle",
+      "dt": 0.0,
+      "vol": 0.35,
+      "word": "happy",
+      "after": "reviews"
+    },
+    {
+      "src": "pop",
+      "dt": 0.0,
+      "vol": 0.35,
+      "word": "reviews",
+      "after": "reviews"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.15,
+      "vol": 0.4,
+      "word": "google"
+    },
+    {
+      "src": "stamp",
+      "dt": -0.05,
+      "vol": 0.5,
+      "word": "first",
+      "after": "reviews"
+    },
+    {
+      "src": "chime",
+      "dt": 0.1,
+      "vol": 0.35,
+      "word": "first",
+      "after": "reviews"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.1,
+      "vol": 0.4,
+      "beat": "end"
+    },
+    {
+      "src": "ratchet",
+      "dt": 0.0,
+      "vol": 0.4,
+      "word": "cars"
+    },
+    {
+      "src": "cash",
+      "dt": 0.0,
+      "vol": 0.4,
+      "word": "itself"
+    },
+    {
+      "src": "confetti",
+      "dt": -0.05,
+      "vol": 0.55,
+      "word": "congrats"
+    },
+    {
+      "src": "premium/whoosh-deep-2.wav",
+      "dt": 0.2,
+      "vol": 0.35,
+      "word": "congrats"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.1,
+      "vol": 0.35,
+      "beat": "cta"
+    }
+  ]
+}

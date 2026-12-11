@@ -1,0 +1,471 @@
+{
+  "id": "dog-built",
+  "composition": "Dogs",
+  "beats": [
+    {
+      "id": "open",
+      "say": "[playfully] You open a dog salon. First customer, one very muddy boy. You wash him, fluff him, and he leaves looking famous."
+    },
+    {
+      "id": "rain",
+      "say": "Then it rains for a week, and every dog in town needs a bath."
+    },
+    {
+      "id": "phone",
+      "say": "Now both your hands are in the tub, and the phone won't stop ringing. Every missed call, ninety dollars gone."
+    },
+    {
+      "id": "site",
+      "say": "So you put up a website. Prices, photos, online booking."
+    },
+    {
+      "id": "seo",
+      "say": "But on Google, you're on page three. So you add SEO, and now you show up first."
+    },
+    {
+      "id": "ai",
+      "say": "Then people ask ChatGPT for the best groomer in town, and it says your name."
+    },
+    {
+      "id": "bot",
+      "say": "So you add an AI assistant. At midnight, somebody asks, can you fit in a nervous poodle? It books him in seconds."
+    },
+    {
+      "id": "end",
+      "say": "Now you just wash dogs. The front desk runs itself."
+    },
+    {
+      "id": "congrats",
+      "say": "[excited] Congrats, you just built the full Sleek Studio setup. Website, SEO, AI search, and an AI assistant."
+    },
+    {
+      "id": "cta",
+      "say": "Want it for your business? Comment PAWS."
+    }
+  ],
+  "you": "GOOD BOYS",
+  "rival": "",
+  "domain": "goodboysdogsalon.com",
+  "cta": "Comment PAWS",
+  "tagline": "Website + SEO + AI search + AI assistant",
+  "music": "light-1",
+  "targetRate": 3.4,
+  "voice": {
+    "take": 0
+  },
+  "sfx": [
+    {
+      "src": "wetshake",
+      "dt": -0.39,
+      "vol": 0.6,
+      "beat": "open"
+    },
+    {
+      "src": "splat",
+      "dt": -0.27,
+      "vol": 0.5,
+      "beat": "open"
+    },
+    {
+      "src": "splat",
+      "dt": -0.08,
+      "vol": 0.45,
+      "beat": "open"
+    },
+    {
+      "src": "splat",
+      "dt": 0.18,
+      "vol": 0.4,
+      "beat": "open"
+    },
+    {
+      "src": "premium/whoosh-deep-1.wav",
+      "dt": -0.25,
+      "vol": 0.45,
+      "word": "salon"
+    },
+    {
+      "src": "bell",
+      "dt": 0.15,
+      "vol": 0.35,
+      "word": "salon"
+    },
+    {
+      "src": "bark",
+      "dt": 0,
+      "vol": 0.4,
+      "word": "first",
+      "after": "open"
+    },
+    {
+      "src": "wetshake",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "muddy"
+    },
+    {
+      "src": "splat",
+      "dt": 0.2,
+      "vol": 0.35,
+      "word": "muddy"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.15,
+      "vol": 0.4,
+      "word": "wash",
+      "after": "open"
+    },
+    {
+      "src": "foam",
+      "dt": 0.2,
+      "vol": 0.5,
+      "word": "wash",
+      "after": "open"
+    },
+    {
+      "src": "dryer",
+      "dt": -0.1,
+      "vol": 0.5,
+      "word": "fluff"
+    },
+    {
+      "src": "poof",
+      "dt": 0.2,
+      "vol": 0.45,
+      "word": "fluff"
+    },
+    {
+      "src": "sparkle",
+      "dt": 0.3,
+      "vol": 0.3,
+      "word": "fluff"
+    },
+    {
+      "src": "camera",
+      "dt": -0.15,
+      "vol": 0.5,
+      "word": "famous"
+    },
+    {
+      "src": "bark",
+      "dt": 0.3,
+      "vol": 0.35,
+      "word": "famous"
+    },
+    {
+      "src": "thunder",
+      "dt": -0.1,
+      "vol": 0.5,
+      "word": "rains"
+    },
+    {
+      "src": "rain",
+      "dt": 0.1,
+      "vol": 0.4,
+      "beat": "rain"
+    },
+    {
+      "src": "dogpack",
+      "dt": -0.2,
+      "vol": 0.5,
+      "word": "every"
+    },
+    {
+      "src": "steps",
+      "dt": 0.1,
+      "vol": 0.3,
+      "word": "every"
+    },
+    {
+      "src": "foam",
+      "dt": 0,
+      "vol": 0.4,
+      "word": "hands"
+    },
+    {
+      "src": "ring",
+      "dt": -0.05,
+      "vol": 0.5,
+      "word": "phone",
+      "after": "phone"
+    },
+    {
+      "src": "vibrate",
+      "dt": 0,
+      "vol": 0.4,
+      "word": "ringing"
+    },
+    {
+      "src": "ring",
+      "dt": 0,
+      "vol": 0.35,
+      "word": "missed"
+    },
+    {
+      "src": "cash",
+      "dt": 0.1,
+      "vol": 0.3,
+      "word": "missed"
+    },
+    {
+      "src": "coins",
+      "dt": 0,
+      "vol": 0.35,
+      "word": "ninety"
+    },
+    {
+      "src": "sadhorn",
+      "dt": 0.05,
+      "vol": 0.4,
+      "word": "gone"
+    },
+    {
+      "src": "whoosh",
+      "dt": 0.2,
+      "vol": 0.4,
+      "beat": "site"
+    },
+    {
+      "src": "premium/transform-2.wav",
+      "dt": -0.2,
+      "vol": 0.4,
+      "word": "website",
+      "after": "site"
+    },
+    {
+      "src": "premium/ui-approve.wav",
+      "dt": 0.05,
+      "vol": 0.4,
+      "word": "website",
+      "after": "site"
+    },
+    {
+      "src": "pop",
+      "dt": -0.1,
+      "vol": 0.35,
+      "word": "prices"
+    },
+    {
+      "src": "pop",
+      "dt": -0.1,
+      "vol": 0.35,
+      "word": "photos"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.35,
+      "word": "online"
+    },
+    {
+      "src": "click",
+      "dt": 0,
+      "vol": 0.4,
+      "word": "booking"
+    },
+    {
+      "src": "premium/whoosh-deep-1.wav",
+      "dt": 0.1,
+      "vol": 0.45,
+      "beat": "seo"
+    },
+    {
+      "src": "buzz",
+      "dt": 0,
+      "vol": 0.35,
+      "word": "three"
+    },
+    {
+      "src": "riser",
+      "dt": 0,
+      "vol": 0.35,
+      "word": "seo",
+      "after": "seo"
+    },
+    {
+      "src": "impact",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "first",
+      "after": "seo"
+    },
+    {
+      "src": "chime",
+      "dt": 0.1,
+      "vol": 0.4,
+      "word": "first",
+      "after": "seo"
+    },
+    {
+      "src": "bark",
+      "dt": 0.3,
+      "vol": 0.3,
+      "word": "first",
+      "after": "seo"
+    },
+    {
+      "src": "swoosh",
+      "dt": 0,
+      "vol": 0.55,
+      "beat": "ai"
+    },
+    {
+      "src": "typing",
+      "dt": 0,
+      "vol": 0.3,
+      "word": "best"
+    },
+    {
+      "src": "ding",
+      "dt": -0.1,
+      "vol": 0.4,
+      "word": "says"
+    },
+    {
+      "src": "pop",
+      "dt": 0,
+      "vol": 0.35,
+      "word": "name"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.1,
+      "vol": 0.55,
+      "beat": "bot"
+    },
+    {
+      "src": "premium/transform-2.wav",
+      "dt": -0.1,
+      "vol": 0.5,
+      "word": "assistant",
+      "after": "bot"
+    },
+    {
+      "src": "robot",
+      "dt": 0.2,
+      "vol": 0.45,
+      "word": "assistant",
+      "after": "bot"
+    },
+    {
+      "src": "crickets",
+      "dt": 0,
+      "vol": 0.35,
+      "word": "midnight"
+    },
+    {
+      "src": "pop",
+      "dt": -0.1,
+      "vol": 0.35,
+      "word": "can"
+    },
+    {
+      "src": "typing",
+      "dt": 0.05,
+      "vol": 0.3,
+      "word": "poodle"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.35,
+      "word": "books"
+    },
+    {
+      "src": "premium/ui-approve.wav",
+      "dt": -0.1,
+      "vol": 0.45,
+      "word": "seconds"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.15,
+      "vol": 0.4,
+      "beat": "end"
+    },
+    {
+      "src": "foam",
+      "dt": 0,
+      "vol": 0.4,
+      "word": "wash",
+      "after": "end"
+    },
+    {
+      "src": "bark",
+      "dt": 0,
+      "vol": 0.35,
+      "word": "dogs"
+    },
+    {
+      "src": "cash",
+      "dt": 0,
+      "vol": 0.35,
+      "word": "desk"
+    },
+    {
+      "src": "cash",
+      "dt": 0.1,
+      "vol": 0.4,
+      "word": "itself"
+    },
+    {
+      "src": "confetti",
+      "dt": -0.05,
+      "vol": 0.55,
+      "word": "congrats"
+    },
+    {
+      "src": "dogpack",
+      "dt": 0.1,
+      "vol": 0.35,
+      "word": "congrats"
+    },
+    {
+      "src": "premium/whoosh-deep-2.wav",
+      "dt": 0.2,
+      "vol": 0.35,
+      "word": "congrats"
+    },
+    {
+      "src": "pop",
+      "dt": 0,
+      "vol": 0.4,
+      "word": "website",
+      "after": "congrats"
+    },
+    {
+      "src": "pop",
+      "dt": 0,
+      "vol": 0.4,
+      "word": "seo",
+      "after": "congrats"
+    },
+    {
+      "src": "pop",
+      "dt": 0,
+      "vol": 0.4,
+      "word": "ai",
+      "after": "congrats"
+    },
+    {
+      "src": "pop",
+      "dt": -0.3,
+      "vol": 0.4,
+      "word": "assistant",
+      "after": "congrats"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.1,
+      "vol": 0.35,
+      "beat": "cta"
+    },
+    {
+      "src": "bark",
+      "dt": 0.1,
+      "vol": 0.45,
+      "word": "paws"
+    }
+  ]
+}

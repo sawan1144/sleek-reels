@@ -1,0 +1,433 @@
+{
+  "id": "pizza-bot",
+  "composition": "Pizza",
+  "beats": [
+    {
+      "id": "hook",
+      "say": "[curious] Why is the worst pizza in town always packed... and yours is empty?"
+    },
+    {
+      "id": "better",
+      "say": "Your pizza? Wood-fired. Fresh dough. Grandma's recipe. Theirs? Frozen. Soggy. Sad."
+    },
+    {
+      "id": "question",
+      "say": "[confused] So why do they get every table?"
+    },
+    {
+      "id": "sarah",
+      "say": "[playfully] Meet Sarah. Friday, seven PM. Five hungry friends."
+    },
+    {
+      "id": "search",
+      "say": "She types pizza near me. Two places pop up. Yours, and theirs."
+    },
+    {
+      "id": "yours",
+      "say": "[sighs] She taps yours. No website. Just a number. She calls. No answer."
+    },
+    {
+      "id": "theirs",
+      "say": "She taps theirs. Mouth-watering photos. And an AI assistant says hi."
+    },
+    {
+      "id": "chat",
+      "say": "Table for six at eight? Done. Any vegan options? Three!"
+    },
+    {
+      "id": "booked",
+      "say": "Booked in thirty seconds. She never even tried your pizza."
+    },
+    {
+      "id": "reveal",
+      "say": "[whispers] It was never the pizza. It was the website."
+    },
+    {
+      "id": "flip",
+      "say": "[excited] Now imagine the best pizza in town... with the best website. Photos that make people hungry. An assistant that answers, and books, every table."
+    },
+    {
+      "id": "close",
+      "say": "Same street. Same Friday. But now, the line's at your door."
+    },
+    {
+      "id": "cta",
+      "say": "Want a website and AI assistant like this? Comment PIZZA."
+    }
+  ],
+  "you": "NONNA'S PIZZA",
+  "rival": "PIZZA PALACE",
+  "domain": "nonnaspizza.com",
+  "cta": "Comment PIZZA",
+  "tagline": "Websites + AI that fill tables",
+  "music": "light-1",
+  "targetRate": 3.4,
+  "voice": {
+    "take": 2
+  },
+  "sfx": [
+    {
+      "src": "whoosh",
+      "dt": -0.1,
+      "vol": 0.3,
+      "beat": "hook"
+    },
+    {
+      "src": "stamp",
+      "dt": -0.05,
+      "vol": 0.6,
+      "word": "worst"
+    },
+    {
+      "src": "crowd",
+      "dt": -0.1,
+      "vol": 0.45,
+      "word": "packed"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "packed"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.25,
+      "vol": 0.5,
+      "word": "yours"
+    },
+    {
+      "src": "crickets",
+      "dt": -0.05,
+      "vol": 0.55,
+      "word": "empty"
+    },
+    {
+      "src": "fire",
+      "dt": -0.1,
+      "vol": 0.55,
+      "word": "woodfired"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "fresh"
+    },
+    {
+      "src": "ding",
+      "dt": -0.05,
+      "vol": 0.4,
+      "word": "grandma's"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.25,
+      "vol": 0.5,
+      "word": "theirs",
+      "after": "better"
+    },
+    {
+      "src": "freeze",
+      "dt": -0.1,
+      "vol": 0.55,
+      "word": "frozen"
+    },
+    {
+      "src": "drip",
+      "dt": 0.0,
+      "vol": 0.5,
+      "word": "soggy"
+    },
+    {
+      "src": "sadhorn",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "sad"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.1,
+      "vol": 0.35,
+      "beat": "question"
+    },
+    {
+      "src": "hit",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "every",
+      "after": "question"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.2,
+      "vol": 0.5,
+      "beat": "sarah"
+    },
+    {
+      "src": "pop",
+      "dt": 0.0,
+      "vol": 0.45,
+      "word": "meet"
+    },
+    {
+      "src": "tick",
+      "dt": 0.0,
+      "vol": 0.35,
+      "word": "friday"
+    },
+    {
+      "src": "growl",
+      "dt": -0.05,
+      "vol": 0.6,
+      "word": "hungry"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.2,
+      "vol": 0.4,
+      "beat": "search"
+    },
+    {
+      "src": "typing",
+      "dt": 0.0,
+      "vol": 0.45,
+      "word": "types"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "two",
+      "after": "search"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "places"
+    },
+    {
+      "src": "tap",
+      "dt": -0.05,
+      "vol": 0.6,
+      "word": "taps",
+      "after": "yours"
+    },
+    {
+      "src": "buzz",
+      "dt": -0.05,
+      "vol": 0.4,
+      "word": "website",
+      "after": "yours"
+    },
+    {
+      "src": "tap",
+      "dt": -0.05,
+      "vol": 0.55,
+      "word": "calls"
+    },
+    {
+      "src": "ring",
+      "dt": 0.15,
+      "vol": 0.4,
+      "word": "calls"
+    },
+    {
+      "src": "swoosh",
+      "dt": 0.05,
+      "vol": 0.45,
+      "word": "calls"
+    },
+    {
+      "src": "buzz",
+      "dt": -0.05,
+      "vol": 0.55,
+      "word": "answer"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.2,
+      "vol": 0.45,
+      "beat": "theirs"
+    },
+    {
+      "src": "tap",
+      "dt": -0.05,
+      "vol": 0.6,
+      "word": "taps",
+      "after": "theirs"
+    },
+    {
+      "src": "sparkle",
+      "dt": 0.0,
+      "vol": 0.35,
+      "word": "photos",
+      "after": "theirs"
+    },
+    {
+      "src": "premium/transform-2.wav",
+      "dt": -0.1,
+      "vol": 0.5,
+      "word": "ai",
+      "after": "theirs"
+    },
+    {
+      "src": "robot",
+      "dt": -0.1,
+      "vol": 0.5,
+      "word": "hi"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "table",
+      "after": "chat"
+    },
+    {
+      "src": "typing",
+      "dt": 0.1,
+      "vol": 0.3,
+      "word": "eight"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.5,
+      "word": "done"
+    },
+    {
+      "src": "pop",
+      "dt": -0.1,
+      "vol": 0.45,
+      "word": "vegan"
+    },
+    {
+      "src": "typing",
+      "dt": 0.35,
+      "vol": 0.3,
+      "word": "vegan"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.5,
+      "word": "three"
+    },
+    {
+      "src": "premium/ui-approve.wav",
+      "dt": -0.05,
+      "vol": 0.6,
+      "word": "booked",
+      "after": "booked"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.25,
+      "vol": 0.45,
+      "word": "never",
+      "after": "booked"
+    },
+    {
+      "src": "riser",
+      "dt": -0.3,
+      "vol": 0.4,
+      "beat": "reveal"
+    },
+    {
+      "src": "stamp",
+      "dt": -0.05,
+      "vol": 0.5,
+      "word": "never",
+      "after": "reveal"
+    },
+    {
+      "src": "hit",
+      "dt": -0.05,
+      "vol": 0.6,
+      "word": "website",
+      "after": "reveal"
+    },
+    {
+      "src": "sparkle",
+      "dt": 0.0,
+      "vol": 0.4,
+      "word": "website",
+      "after": "reveal"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.2,
+      "vol": 0.45,
+      "beat": "flip"
+    },
+    {
+      "src": "chime",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "best",
+      "after": "flip"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.15,
+      "vol": 0.45,
+      "word": "website",
+      "after": "flip"
+    },
+    {
+      "src": "pop",
+      "dt": -0.08,
+      "vol": 0.5,
+      "word": "photos",
+      "after": "flip"
+    },
+    {
+      "src": "robot",
+      "dt": -0.05,
+      "vol": 0.4,
+      "word": "assistant",
+      "after": "flip"
+    },
+    {
+      "src": "pop",
+      "dt": -0.08,
+      "vol": 0.5,
+      "word": "answers"
+    },
+    {
+      "src": "pop",
+      "dt": -0.08,
+      "vol": 0.5,
+      "word": "books"
+    },
+    {
+      "src": "crowd",
+      "dt": 0.0,
+      "vol": 0.45,
+      "word": "street",
+      "after": "close"
+    },
+    {
+      "src": "bell",
+      "dt": -0.1,
+      "vol": 0.55,
+      "word": "door",
+      "after": "close"
+    },
+    {
+      "src": "cash",
+      "dt": 0.15,
+      "vol": 0.45,
+      "word": "door",
+      "after": "close"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.1,
+      "vol": 0.35,
+      "beat": "cta"
+    }
+  ]
+}

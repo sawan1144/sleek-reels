@@ -1,0 +1,427 @@
+{
+  "id": "leak-plumber",
+  "composition": "Leak",
+  "beats": [
+    {
+      "id": "hook",
+      "say": "[curious] This plumber fixes leaks all day... but his business has the biggest leak in town."
+    },
+    {
+      "id": "setup",
+      "say": "[playfully] Meet Dave. Twenty years. Five-star work. Always busy."
+    },
+    {
+      "id": "leak1",
+      "say": "Monday, nine PM. A burst pipe. Someone calls Dave. He's under a sink. Missed call. Minus four hundred dollars."
+    },
+    {
+      "id": "leak2",
+      "say": "Tuesday. Someone googles plumber near me. Dave's not there. Minus eight hundred."
+    },
+    {
+      "id": "leak3",
+      "say": "Saturday. Someone asks ChatGPT. It's never heard of Dave. Minus twelve hundred."
+    },
+    {
+      "id": "total",
+      "say": "[sighs] By December? Forty thousand dollars. Leaked."
+    },
+    {
+      "id": "turn",
+      "say": "[whispers] So we patched it."
+    },
+    {
+      "id": "fix",
+      "say": "[excited] A website that shows up for near me. AI search, so ChatGPT recommends him. And an AI assistant that answers every call, books the job, and texts Dave."
+    },
+    {
+      "id": "result",
+      "say": "Monday, nine PM. Burst pipe. Booked in forty seconds. While Dave's still under that sink."
+    },
+    {
+      "id": "close",
+      "say": "[laughs] Same Dave. Same great work. Zero leaks."
+    },
+    {
+      "id": "cta",
+      "say": "Want to patch your leak? Comment LEAK."
+    }
+  ],
+  "you": "DAVE'S PLUMBING",
+  "rival": "",
+  "domain": "davesplumbing.com",
+  "cta": "Comment LEAK",
+  "tagline": "Websites + SEO + AI that plug the leaks",
+  "music": "light-1",
+  "targetRate": 3.4,
+  "voice": {
+    "take": 0
+  },
+  "sfx": [
+    {
+      "src": "spray",
+      "dt": -0.2,
+      "vol": 0.4,
+      "beat": "hook"
+    },
+    {
+      "src": "clank",
+      "dt": -0.05,
+      "vol": 0.5,
+      "word": "plumber"
+    },
+    {
+      "src": "chime",
+      "dt": -0.05,
+      "vol": 0.4,
+      "word": "leaks"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.2,
+      "vol": 0.5,
+      "word": "but"
+    },
+    {
+      "src": "coins",
+      "dt": 0.0,
+      "vol": 0.55,
+      "word": "business"
+    },
+    {
+      "src": "stamp",
+      "dt": -0.05,
+      "vol": 0.5,
+      "word": "biggest"
+    },
+    {
+      "src": "premium/whoosh-deep-1.wav",
+      "dt": -0.15,
+      "vol": 0.4,
+      "beat": "setup"
+    },
+    {
+      "src": "pop",
+      "dt": 0.0,
+      "vol": 0.45,
+      "word": "meet"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "twenty"
+    },
+    {
+      "src": "ding",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "fivestar"
+    },
+    {
+      "src": "ring",
+      "dt": 0.0,
+      "vol": 0.35,
+      "word": "always"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.2,
+      "vol": 0.45,
+      "beat": "leak1"
+    },
+    {
+      "src": "tick",
+      "dt": 0.0,
+      "vol": 0.35,
+      "word": "nine",
+      "after": "leak1"
+    },
+    {
+      "src": "spray",
+      "dt": -0.05,
+      "vol": 0.5,
+      "word": "burst"
+    },
+    {
+      "src": "ring",
+      "dt": 0.1,
+      "vol": 0.4,
+      "word": "calls"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.25,
+      "vol": 0.45,
+      "word": "under"
+    },
+    {
+      "src": "vibrate",
+      "dt": 0.1,
+      "vol": 0.5,
+      "word": "under"
+    },
+    {
+      "src": "buzz",
+      "dt": -0.05,
+      "vol": 0.55,
+      "word": "missed"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.2,
+      "vol": 0.45,
+      "word": "minus",
+      "after": "leak1"
+    },
+    {
+      "src": "coins",
+      "dt": 0.05,
+      "vol": 0.55,
+      "word": "minus",
+      "after": "leak1"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.15,
+      "vol": 0.4,
+      "beat": "leak2"
+    },
+    {
+      "src": "typing",
+      "dt": 0.0,
+      "vol": 0.45,
+      "word": "googles"
+    },
+    {
+      "src": "pop",
+      "dt": 0.3,
+      "vol": 0.4,
+      "word": "near",
+      "after": "leak2"
+    },
+    {
+      "src": "buzz",
+      "dt": -0.05,
+      "vol": 0.5,
+      "word": "not",
+      "after": "leak2"
+    },
+    {
+      "src": "coins",
+      "dt": 0.05,
+      "vol": 0.55,
+      "word": "minus",
+      "after": "leak2"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.15,
+      "vol": 0.4,
+      "beat": "leak3"
+    },
+    {
+      "src": "typing",
+      "dt": 0.0,
+      "vol": 0.4,
+      "word": "asks"
+    },
+    {
+      "src": "sparkle",
+      "dt": -0.15,
+      "vol": 0.35,
+      "word": "never"
+    },
+    {
+      "src": "buzz",
+      "dt": -0.05,
+      "vol": 0.5,
+      "word": "heard"
+    },
+    {
+      "src": "coins",
+      "dt": 0.05,
+      "vol": 0.55,
+      "word": "minus",
+      "after": "leak3"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.1,
+      "vol": 0.35,
+      "beat": "total"
+    },
+    {
+      "src": "tick",
+      "dt": -0.2,
+      "vol": 0.45,
+      "word": "forty",
+      "after": "total"
+    },
+    {
+      "src": "coins",
+      "dt": 0.0,
+      "vol": 0.5,
+      "word": "forty",
+      "after": "total"
+    },
+    {
+      "src": "sadhorn",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "leaked"
+    },
+    {
+      "src": "stamp",
+      "dt": 0.0,
+      "vol": 0.5,
+      "word": "leaked"
+    },
+    {
+      "src": "riser",
+      "dt": -0.3,
+      "vol": 0.35,
+      "beat": "turn"
+    },
+    {
+      "src": "pop",
+      "dt": -0.1,
+      "vol": 0.45,
+      "word": "patched"
+    },
+    {
+      "src": "sparkle",
+      "dt": 0.0,
+      "vol": 0.35,
+      "word": "patched"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.1,
+      "vol": 0.35,
+      "beat": "fix"
+    },
+    {
+      "src": "slap",
+      "dt": 0.05,
+      "vol": 0.6,
+      "word": "near",
+      "after": "fix"
+    },
+    {
+      "src": "pop",
+      "dt": -0.08,
+      "vol": 0.45,
+      "word": "near",
+      "after": "fix"
+    },
+    {
+      "src": "slap",
+      "dt": 0.05,
+      "vol": 0.6,
+      "word": "recommends"
+    },
+    {
+      "src": "pop",
+      "dt": -0.08,
+      "vol": 0.45,
+      "word": "recommends"
+    },
+    {
+      "src": "robot",
+      "dt": -0.05,
+      "vol": 0.4,
+      "word": "assistant",
+      "after": "fix"
+    },
+    {
+      "src": "slap",
+      "dt": 0.05,
+      "vol": 0.6,
+      "word": "answers"
+    },
+    {
+      "src": "cash",
+      "dt": 0.0,
+      "vol": 0.45,
+      "word": "texts"
+    },
+    {
+      "src": "coins",
+      "dt": 0.2,
+      "vol": 0.45,
+      "word": "texts"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.2,
+      "vol": 0.45,
+      "beat": "result"
+    },
+    {
+      "src": "spray",
+      "dt": -0.05,
+      "vol": 0.4,
+      "word": "burst",
+      "after": "result"
+    },
+    {
+      "src": "pop",
+      "dt": 0.2,
+      "vol": 0.4,
+      "word": "burst",
+      "after": "result"
+    },
+    {
+      "src": "premium/ui-approve.wav",
+      "dt": -0.05,
+      "vol": 0.6,
+      "word": "booked",
+      "after": "result"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.25,
+      "vol": 0.45,
+      "word": "while"
+    },
+    {
+      "src": "ding",
+      "dt": 0.1,
+      "vol": 0.5,
+      "word": "while"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.2,
+      "vol": 0.45,
+      "beat": "close"
+    },
+    {
+      "src": "coins",
+      "dt": 0.0,
+      "vol": 0.45,
+      "word": "same",
+      "after": "close"
+    },
+    {
+      "src": "chime",
+      "dt": -0.05,
+      "vol": 0.55,
+      "word": "zero"
+    },
+    {
+      "src": "cash",
+      "dt": 0.0,
+      "vol": 0.45,
+      "word": "leaks",
+      "after": "close"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.1,
+      "vol": 0.35,
+      "beat": "cta"
+    }
+  ]
+}

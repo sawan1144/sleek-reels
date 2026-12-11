@@ -1,0 +1,422 @@
+{
+  "id": "steal-bot-roofer",
+  "composition": "StealBot",
+  "beats": [
+    {
+      "id": "hook",
+      "say": "[mischievously] How to steal customers from the roofer next door. Completely legal."
+    },
+    {
+      "id": "same",
+      "say": "You both fix great roofs. Same street, same prices, same five stars."
+    },
+    {
+      "id": "storm",
+      "say": "[excited] Then a storm hits. Who gets the job?"
+    },
+    {
+      "id": "mike",
+      "say": "[playfully] Meet Mike. Eleven PM. Water pouring through his ceiling."
+    },
+    {
+      "id": "call",
+      "say": "He calls the guy next door. Voicemail."
+    },
+    {
+      "id": "form",
+      "say": "He tries their website. A contact form. We'll get back to you in two to three days."
+    },
+    {
+      "id": "steal",
+      "say": "[whispers] And that's the moment you steal him."
+    },
+    {
+      "id": "site",
+      "say": "[excited] Mike opens your website, and an AI assistant says hi."
+    },
+    {
+      "id": "chat",
+      "say": "Do you handle insurance claims? Yep. How soon can you come? Tomorrow, nine AM."
+    },
+    {
+      "id": "book",
+      "say": "Two taps. Booked. And his details are already on your phone."
+    },
+    {
+      "id": "rival",
+      "say": "[laughs] The guy next door? Still waiting."
+    },
+    {
+      "id": "reveal",
+      "say": "So what does your website have that theirs doesn't? An assistant that answers, quotes, and books, all night long."
+    },
+    {
+      "id": "close",
+      "say": "Same street. Same storm. But now, they call you."
+    },
+    {
+      "id": "cta",
+      "say": "Want a website and AI assistant like this? Comment ROOF."
+    }
+  ],
+  "you": "RIDGE ROOFING",
+  "rival": "APEX ROOFING",
+  "domain": "ridgeroofing.com",
+  "cta": "Comment ROOF",
+  "tagline": "Websites + AI that win the job",
+  "music": "light-1",
+  "targetRate": 3.4,
+  "sfx": [
+    {
+      "src": "whoosh",
+      "dt": -0.1,
+      "vol": 0.35,
+      "beat": "hook"
+    },
+    {
+      "src": "magnet",
+      "dt": -0.1,
+      "vol": 0.5,
+      "word": "steal"
+    },
+    {
+      "src": "crowd",
+      "dt": 0.2,
+      "vol": 0.25,
+      "word": "steal"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.15,
+      "vol": 0.45,
+      "word": "next"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.4,
+      "word": "roofer"
+    },
+    {
+      "src": "stamp",
+      "dt": -0.05,
+      "vol": 0.6,
+      "word": "completely"
+    },
+    {
+      "src": "pop",
+      "dt": 0.0,
+      "vol": 0.4,
+      "word": "both"
+    },
+    {
+      "src": "ding",
+      "dt": 0.0,
+      "vol": 0.35,
+      "word": "great"
+    },
+    {
+      "src": "tap",
+      "dt": -0.05,
+      "vol": 0.5,
+      "word": "same"
+    },
+    {
+      "src": "pop",
+      "dt": -0.3,
+      "vol": 0.45,
+      "word": "prices"
+    },
+    {
+      "src": "ding",
+      "dt": -0.35,
+      "vol": 0.45,
+      "word": "stars"
+    },
+    {
+      "src": "thunder",
+      "dt": -0.1,
+      "vol": 0.55,
+      "word": "storm"
+    },
+    {
+      "src": "rain",
+      "dt": 0.0,
+      "vol": 0.32,
+      "beat": "storm"
+    },
+    {
+      "src": "hit",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "who"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.25,
+      "vol": 0.5,
+      "beat": "mike"
+    },
+    {
+      "src": "pop",
+      "dt": 0.0,
+      "vol": 0.45,
+      "word": "meet"
+    },
+    {
+      "src": "tick",
+      "dt": 0.0,
+      "vol": 0.4,
+      "word": "eleven"
+    },
+    {
+      "src": "drip",
+      "dt": 0.0,
+      "vol": 0.5,
+      "word": "ceiling"
+    },
+    {
+      "src": "drip",
+      "dt": 0.4,
+      "vol": 0.4,
+      "word": "ceiling"
+    },
+    {
+      "src": "ring",
+      "dt": -0.1,
+      "vol": 0.4,
+      "word": "calls"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.3,
+      "vol": 0.45,
+      "word": "voicemail"
+    },
+    {
+      "src": "buzz",
+      "dt": -0.05,
+      "vol": 0.55,
+      "word": "voicemail"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.2,
+      "vol": 0.4,
+      "beat": "form"
+    },
+    {
+      "src": "typing",
+      "dt": -0.5,
+      "vol": 0.4,
+      "word": "contact"
+    },
+    {
+      "src": "click",
+      "dt": -0.15,
+      "vol": 0.5,
+      "word": "we'll"
+    },
+    {
+      "src": "tick",
+      "dt": 0.0,
+      "vol": 0.4,
+      "word": "days"
+    },
+    {
+      "src": "riser",
+      "dt": -0.3,
+      "vol": 0.45,
+      "beat": "steal"
+    },
+    {
+      "src": "magnet",
+      "dt": -0.1,
+      "vol": 0.55,
+      "word": "steal",
+      "after": "steal"
+    },
+    {
+      "src": "hit",
+      "dt": 0.05,
+      "vol": 0.55,
+      "word": "him"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.15,
+      "vol": 0.4,
+      "beat": "site"
+    },
+    {
+      "src": "premium/transform-2.wav",
+      "dt": -0.1,
+      "vol": 0.55,
+      "word": "ai",
+      "after": "site"
+    },
+    {
+      "src": "robot",
+      "dt": -0.1,
+      "vol": 0.5,
+      "word": "hi"
+    },
+    {
+      "src": "sparkle",
+      "dt": 0.0,
+      "vol": 0.4,
+      "word": "ai",
+      "after": "site"
+    },
+    {
+      "src": "pop",
+      "dt": 0.0,
+      "vol": 0.45,
+      "word": "do",
+      "after": "chat"
+    },
+    {
+      "src": "typing",
+      "dt": 0.1,
+      "vol": 0.3,
+      "word": "claims"
+    },
+    {
+      "src": "pop",
+      "dt": 0.0,
+      "vol": 0.5,
+      "word": "yep"
+    },
+    {
+      "src": "pop",
+      "dt": 0.0,
+      "vol": 0.45,
+      "word": "how",
+      "after": "chat"
+    },
+    {
+      "src": "typing",
+      "dt": 0.1,
+      "vol": 0.3,
+      "word": "come"
+    },
+    {
+      "src": "pop",
+      "dt": 0.0,
+      "vol": 0.5,
+      "word": "tomorrow"
+    },
+    {
+      "src": "tap",
+      "dt": -0.05,
+      "vol": 0.6,
+      "word": "two",
+      "after": "book"
+    },
+    {
+      "src": "tap",
+      "dt": -0.05,
+      "vol": 0.6,
+      "word": "taps"
+    },
+    {
+      "src": "premium/ui-approve.wav",
+      "dt": -0.05,
+      "vol": 0.6,
+      "word": "booked"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.25,
+      "vol": 0.5,
+      "word": "and",
+      "after": "book"
+    },
+    {
+      "src": "vibrate",
+      "dt": -0.1,
+      "vol": 0.55,
+      "word": "details"
+    },
+    {
+      "src": "ding",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "phone",
+      "after": "book"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.25,
+      "vol": 0.5,
+      "beat": "rival"
+    },
+    {
+      "src": "snore",
+      "dt": 0.05,
+      "vol": 0.5,
+      "word": "still"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.1,
+      "vol": 0.35,
+      "beat": "reveal"
+    },
+    {
+      "src": "robot",
+      "dt": 0.15,
+      "vol": 0.4,
+      "beat": "reveal"
+    },
+    {
+      "src": "pop",
+      "dt": -0.08,
+      "vol": 0.5,
+      "word": "answers"
+    },
+    {
+      "src": "pop",
+      "dt": -0.08,
+      "vol": 0.5,
+      "word": "quotes"
+    },
+    {
+      "src": "pop",
+      "dt": -0.08,
+      "vol": 0.5,
+      "word": "books",
+      "after": "reveal"
+    },
+    {
+      "src": "chime",
+      "dt": -0.08,
+      "vol": 0.5,
+      "word": "night",
+      "after": "reveal"
+    },
+    {
+      "src": "crowd",
+      "dt": 0.0,
+      "vol": 0.4,
+      "word": "street",
+      "after": "close"
+    },
+    {
+      "src": "cash",
+      "dt": -0.05,
+      "vol": 0.55,
+      "word": "you",
+      "after": "close"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.1,
+      "vol": 0.35,
+      "beat": "cta"
+    }
+  ],
+  "voice": {
+    "take": 3
+  }
+}

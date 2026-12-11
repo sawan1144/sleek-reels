@@ -1,0 +1,372 @@
+{
+  "id": "doc-ai-plumber",
+  "composition": "Doc",
+  "beats": [
+    {
+      "id": "hook",
+      "say": "Your next customer won't Google you. They'll ask ChatGPT who to call. And for most plumbing companies, it doesn't even mention them."
+    },
+    {
+      "id": "picture",
+      "say": "Picture a plumbing company in your town. Twenty years. Four trucks. Three hundred five-star reviews, all on a Facebook page."
+    },
+    {
+      "id": "burst",
+      "say": "Now a pipe bursts at nine PM. The homeowner opens ChatGPT and asks, who's the best emergency plumber near me?"
+    },
+    {
+      "id": "answer",
+      "say": "A few seconds later, it gives three names. Not the three best plumbers. The three it could read about."
+    },
+    {
+      "id": "reads",
+      "say": "Because AI doesn't drive around your town. It reads. Websites, service pages, reviews, prices, opening hours."
+    },
+    {
+      "id": "empty",
+      "say": "A two-page website from twenty fourteen? There's almost nothing to read. So that company isn't on the list."
+    },
+    {
+      "id": "ads",
+      "say": "So the owner does what everyone does. He buys more ads. But people still ask AI before they call, and AI keeps naming the same three companies."
+    },
+    {
+      "id": "math",
+      "say": "Say an average job is fifteen hundred dollars. If that list sends just two jobs a week somewhere else, that's a hundred and fifty-six thousand dollars a year."
+    },
+    {
+      "id": "loop",
+      "say": "And it compounds. Every job those three win brings another review, another mention, so AI recommends them even more. The list gets harder to get on every month you wait."
+    },
+    {
+      "id": "pitch",
+      "say": "That's what we fix at Sleek Studio. We build websites AI can actually read, get you into those answers, and add an AI assistant that books the job at nine PM."
+    },
+    {
+      "id": "cta",
+      "say": "Send this to someone who owns a plumbing, HVAC or roofing company. And if that's you, comment AI, and we'll show you what ChatGPT says about your business."
+    }
+  ],
+  "you": "HARBOR PLUMBING",
+  "rival": "",
+  "domain": "sleekstudio.dev",
+  "cta": "Comment AI",
+  "tagline": "Websites AI can read. Answers that book jobs.",
+  "music": "light-1",
+  "musicLufs": -24,
+  "targetRate": 3.3,
+  "voice": {
+    "stability": 0.5,
+    "take": 1
+  },
+  "sfx": [
+    {
+      "src": "premium/granular-long-1.wav",
+      "dt": -0.2,
+      "vol": 0.25,
+      "beat": "hook"
+    },
+    {
+      "src": "typing",
+      "dt": 0.0,
+      "vol": 0.3,
+      "word": "ask"
+    },
+    {
+      "src": "tap",
+      "dt": 0.2,
+      "vol": 0.35,
+      "word": "call",
+      "after": "hook"
+    },
+    {
+      "src": "pop",
+      "dt": -0.5,
+      "vol": 0.25,
+      "word": "mention"
+    },
+    {
+      "src": "hit",
+      "dt": -0.05,
+      "vol": 0.35,
+      "word": "mention"
+    },
+    {
+      "src": "premium/whoosh-deep-1.wav",
+      "dt": 0.1,
+      "vol": 0.35,
+      "beat": "picture"
+    },
+    {
+      "src": "tick",
+      "dt": 0.0,
+      "vol": 0.25,
+      "word": "twenty",
+      "after": "picture"
+    },
+    {
+      "src": "tap",
+      "dt": 0.0,
+      "vol": 0.3,
+      "word": "four"
+    },
+    {
+      "src": "tick",
+      "dt": 0.0,
+      "vol": 0.25,
+      "word": "three",
+      "after": "picture"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.25,
+      "word": "facebook"
+    },
+    {
+      "src": "premium/whoosh-deep-2.wav",
+      "dt": 0.1,
+      "vol": 0.35,
+      "beat": "burst"
+    },
+    {
+      "src": "spray",
+      "dt": -0.05,
+      "vol": 0.3,
+      "word": "bursts"
+    },
+    {
+      "src": "tick",
+      "dt": 0.0,
+      "vol": 0.25,
+      "word": "nine",
+      "after": "burst"
+    },
+    {
+      "src": "premium/whoosh-deep-1.wav",
+      "dt": -0.6,
+      "vol": 0.3,
+      "word": "asks"
+    },
+    {
+      "src": "typing",
+      "dt": 0.0,
+      "vol": 0.25,
+      "word": "asks"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.25,
+      "word": "names"
+    },
+    {
+      "src": "hit",
+      "dt": -0.05,
+      "vol": 0.35,
+      "word": "read",
+      "after": "answer"
+    },
+    {
+      "src": "premium/whoosh-deep-2.wav",
+      "dt": 0.1,
+      "vol": 0.35,
+      "beat": "reads"
+    },
+    {
+      "src": "tap",
+      "dt": 0.0,
+      "vol": 0.25,
+      "word": "websites",
+      "after": "reads"
+    },
+    {
+      "src": "tap",
+      "dt": 0.0,
+      "vol": 0.25,
+      "word": "service",
+      "after": "reads"
+    },
+    {
+      "src": "tap",
+      "dt": 0.0,
+      "vol": 0.25,
+      "word": "reviews",
+      "after": "reads"
+    },
+    {
+      "src": "tap",
+      "dt": 0.0,
+      "vol": 0.25,
+      "word": "prices"
+    },
+    {
+      "src": "tap",
+      "dt": 0.0,
+      "vol": 0.25,
+      "word": "hours"
+    },
+    {
+      "src": "premium/whoosh-deep-1.wav",
+      "dt": 0.1,
+      "vol": 0.35,
+      "beat": "empty"
+    },
+    {
+      "src": "tick",
+      "dt": 0.0,
+      "vol": 0.3,
+      "word": "nothing"
+    },
+    {
+      "src": "stamp",
+      "dt": -0.05,
+      "vol": 0.4,
+      "word": "list",
+      "after": "empty"
+    },
+    {
+      "src": "premium/whoosh-deep-2.wav",
+      "dt": 0.1,
+      "vol": 0.35,
+      "beat": "ads"
+    },
+    {
+      "src": "tick",
+      "dt": 0.0,
+      "vol": 0.3,
+      "word": "buys"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.25,
+      "word": "same"
+    },
+    {
+      "src": "premium/whoosh-deep-1.wav",
+      "dt": 0.1,
+      "vol": 0.35,
+      "beat": "math"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.25,
+      "word": "fifteen"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.25,
+      "word": "two",
+      "after": "math"
+    },
+    {
+      "src": "tick",
+      "dt": 0.0,
+      "vol": 0.3,
+      "word": "week"
+    },
+    {
+      "src": "cash",
+      "dt": 0.1,
+      "vol": 0.3,
+      "word": "year",
+      "after": "math"
+    },
+    {
+      "src": "hit",
+      "dt": -0.05,
+      "vol": 0.35,
+      "word": "year",
+      "after": "math"
+    },
+    {
+      "src": "premium/whoosh-deep-2.wav",
+      "dt": 0.1,
+      "vol": 0.35,
+      "beat": "loop"
+    },
+    {
+      "src": "tap",
+      "dt": 0.0,
+      "vol": 0.25,
+      "word": "review"
+    },
+    {
+      "src": "tap",
+      "dt": 0.0,
+      "vol": 0.25,
+      "word": "mention",
+      "after": "loop"
+    },
+    {
+      "src": "tap",
+      "dt": 0.0,
+      "vol": 0.25,
+      "word": "recommends"
+    },
+    {
+      "src": "riser",
+      "dt": -0.4,
+      "vol": 0.25,
+      "word": "harder"
+    },
+    {
+      "src": "premium/whoosh-deep-1.wav",
+      "dt": 0.1,
+      "vol": 0.35,
+      "beat": "pitch"
+    },
+    {
+      "src": "chime",
+      "dt": -0.05,
+      "vol": 0.3,
+      "word": "sleek"
+    },
+    {
+      "src": "pop",
+      "dt": 0.2,
+      "vol": 0.25,
+      "word": "build"
+    },
+    {
+      "src": "pop",
+      "dt": -0.1,
+      "vol": 0.25,
+      "word": "answers"
+    },
+    {
+      "src": "premium/ui-approve.wav",
+      "dt": -0.05,
+      "vol": 0.4,
+      "word": "books"
+    },
+    {
+      "src": "premium/whoosh-deep-2.wav",
+      "dt": 0.1,
+      "vol": 0.35,
+      "beat": "cta"
+    },
+    {
+      "src": "tap",
+      "dt": 0.0,
+      "vol": 0.35,
+      "word": "plumbing",
+      "after": "cta"
+    },
+    {
+      "src": "tap",
+      "dt": 0.0,
+      "vol": 0.35,
+      "word": "hvac"
+    },
+    {
+      "src": "tap",
+      "dt": 0.0,
+      "vol": 0.35,
+      "word": "roofing"
+    }
+  ]
+}

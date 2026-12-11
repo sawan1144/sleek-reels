@@ -1,0 +1,335 @@
+{
+  "id": "lights-electrician",
+  "composition": "Lights",
+  "beats": [
+    {
+      "id": "hook",
+      "say": "[curious] This electrician keeps the whole town's lights on... but his business is in the dark."
+    },
+    {
+      "id": "three",
+      "say": "Three things are switching his customers off."
+    },
+    {
+      "id": "one",
+      "say": "One. Calls after six go to voicemail. Click."
+    },
+    {
+      "id": "two",
+      "say": "Two. He's on page three for electrician near me. Click."
+    },
+    {
+      "id": "three2",
+      "say": "Three. ChatGPT recommends someone else. Click."
+    },
+    {
+      "id": "cost",
+      "say": "[sighs] That's forty grand a year. Lights out."
+    },
+    {
+      "id": "fix",
+      "say": "[excited] So we flip all three back on. SEO, AI search, and an AI assistant that books jobs at midnight."
+    },
+    {
+      "id": "close",
+      "say": "Same electrician. Lights on. Phone ringing."
+    },
+    {
+      "id": "cta",
+      "say": "Is your business in the dark? Comment LIGHTS."
+    }
+  ],
+  "you": "MIKE'S ELECTRIC",
+  "rival": "",
+  "domain": "mikeselectric.com",
+  "cta": "Comment LIGHTS",
+  "tagline": "SEO + websites + AI that keep you booked",
+  "music": "light-1",
+  "targetRate": 3.4,
+  "voice": {
+    "take": 1
+  },
+  "sfx": [
+    {
+      "src": "powerup",
+      "dt": 0.1,
+      "vol": 0.4,
+      "word": "electrician"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.1,
+      "vol": 0.4,
+      "word": "keeps"
+    },
+    {
+      "src": "pop",
+      "dt": 0.0,
+      "vol": 0.35,
+      "word": "lights",
+      "after": "hook"
+    },
+    {
+      "src": "pop",
+      "dt": 0.18,
+      "vol": 0.35,
+      "word": "lights",
+      "after": "hook"
+    },
+    {
+      "src": "pop",
+      "dt": 0.36,
+      "vol": 0.35,
+      "word": "lights",
+      "after": "hook"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.2,
+      "vol": 0.4,
+      "word": "business"
+    },
+    {
+      "src": "powerdown",
+      "dt": -0.1,
+      "vol": 0.6,
+      "word": "dark",
+      "after": "hook"
+    },
+    {
+      "src": "hit",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "dark",
+      "after": "hook"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.1,
+      "vol": 0.4,
+      "beat": "three"
+    },
+    {
+      "src": "pop",
+      "dt": 0.0,
+      "vol": 0.35,
+      "word": "switching"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.1,
+      "vol": 0.4,
+      "beat": "one"
+    },
+    {
+      "src": "ring",
+      "dt": 0.0,
+      "vol": 0.35,
+      "word": "calls"
+    },
+    {
+      "src": "buzz",
+      "dt": -0.05,
+      "vol": 0.5,
+      "word": "voicemail"
+    },
+    {
+      "src": "lightswitch",
+      "dt": -0.03,
+      "vol": 0.75,
+      "word": "click",
+      "after": "one"
+    },
+    {
+      "src": "powerdown",
+      "dt": 0.05,
+      "vol": 0.3,
+      "word": "click",
+      "after": "one"
+    },
+    {
+      "src": "cash",
+      "dt": 0.25,
+      "vol": 0.2,
+      "word": "click",
+      "after": "one"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.1,
+      "vol": 0.4,
+      "beat": "two"
+    },
+    {
+      "src": "typing",
+      "dt": 0.2,
+      "vol": 0.35,
+      "beat": "two"
+    },
+    {
+      "src": "buzz",
+      "dt": -0.05,
+      "vol": 0.4,
+      "word": "three",
+      "after": "two"
+    },
+    {
+      "src": "lightswitch",
+      "dt": -0.03,
+      "vol": 0.75,
+      "word": "click",
+      "after": "two"
+    },
+    {
+      "src": "powerdown",
+      "dt": 0.05,
+      "vol": 0.3,
+      "word": "click",
+      "after": "two"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.1,
+      "vol": 0.4,
+      "beat": "three2"
+    },
+    {
+      "src": "sparkle",
+      "dt": -0.1,
+      "vol": 0.3,
+      "word": "recommends"
+    },
+    {
+      "src": "buzz",
+      "dt": -0.05,
+      "vol": 0.4,
+      "word": "else"
+    },
+    {
+      "src": "lightswitch",
+      "dt": -0.03,
+      "vol": 0.75,
+      "word": "click",
+      "after": "three2"
+    },
+    {
+      "src": "powerdown",
+      "dt": 0.05,
+      "vol": 0.3,
+      "word": "click",
+      "after": "three2"
+    },
+    {
+      "src": "tick",
+      "dt": -0.2,
+      "vol": 0.4,
+      "word": "forty"
+    },
+    {
+      "src": "stamp",
+      "dt": 0.0,
+      "vol": 0.45,
+      "word": "forty"
+    },
+    {
+      "src": "powerdown",
+      "dt": -0.15,
+      "vol": 0.6,
+      "word": "out",
+      "after": "cost"
+    },
+    {
+      "src": "boom",
+      "dt": -0.05,
+      "vol": 0.35,
+      "word": "out",
+      "after": "cost"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.1,
+      "vol": 0.45,
+      "beat": "fix"
+    },
+    {
+      "src": "lightswitch",
+      "dt": -0.03,
+      "vol": 0.7,
+      "word": "flip"
+    },
+    {
+      "src": "lightswitch",
+      "dt": 0.12,
+      "vol": 0.7,
+      "word": "flip"
+    },
+    {
+      "src": "lightswitch",
+      "dt": 0.27,
+      "vol": 0.7,
+      "word": "flip"
+    },
+    {
+      "src": "powerup",
+      "dt": 0.3,
+      "vol": 0.45,
+      "word": "flip"
+    },
+    {
+      "src": "pop",
+      "dt": -0.08,
+      "vol": 0.45,
+      "word": "seo"
+    },
+    {
+      "src": "pop",
+      "dt": -0.08,
+      "vol": 0.45,
+      "word": "ai",
+      "after": "fix"
+    },
+    {
+      "src": "robot",
+      "dt": -0.05,
+      "vol": 0.4,
+      "word": "assistant"
+    },
+    {
+      "src": "chime",
+      "dt": -0.05,
+      "vol": 0.4,
+      "word": "midnight"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.1,
+      "vol": 0.45,
+      "beat": "close"
+    },
+    {
+      "src": "powerup",
+      "dt": -0.1,
+      "vol": 0.4,
+      "word": "lights",
+      "after": "close"
+    },
+    {
+      "src": "ring",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "ringing"
+    },
+    {
+      "src": "cash",
+      "dt": 0.3,
+      "vol": 0.4,
+      "word": "ringing"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.1,
+      "vol": 0.35,
+      "beat": "cta"
+    }
+  ]
+}

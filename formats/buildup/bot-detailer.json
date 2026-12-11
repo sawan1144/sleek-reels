@@ -1,0 +1,362 @@
+{
+  "id": "bot-detailer",
+  "composition": "Bot",
+  "beats": [
+    {
+      "id": "hook",
+      "say": "[mischievously] This detailer hired an employee who never sleeps, never takes a day off, and isn't even human."
+    },
+    {
+      "id": "meet",
+      "say": "[playfully] Meet Jay. One man, one bay, booked solid."
+    },
+    {
+      "id": "busy",
+      "say": "But every time his hands are full of foam, his phone blows up."
+    },
+    {
+      "id": "qs",
+      "say": "How much for a full detail? Do you do ceramic? Any spots Saturday?"
+    },
+    {
+      "id": "miss",
+      "say": "[sighs] By the time he calls back, they've booked the guy down the road."
+    },
+    {
+      "id": "hire",
+      "say": "[excited] So Jay put an AI assistant on his website."
+    },
+    {
+      "id": "answer",
+      "say": "Now someone asks the price, and it answers in two seconds."
+    },
+    {
+      "id": "ceramic",
+      "say": "Ceramic coating? It explains it, quotes it, and books Saturday."
+    },
+    {
+      "id": "night",
+      "say": "Two AM, Jay's asleep, and it's still taking bookings."
+    },
+    {
+      "id": "morning",
+      "say": "[laughs] He wakes up to a full weekend, and every lead in his inbox."
+    },
+    {
+      "id": "reveal",
+      "say": "Same Jay. Same bay. He just stopped losing the customers who couldn't wait."
+    },
+    {
+      "id": "cta",
+      "say": "Want an assistant like this on your website? Comment BOT."
+    }
+  ],
+  "you": "JAY'S DETAILING",
+  "domain": "jaysdetailing.com",
+  "cta": "Comment BOT",
+  "tagline": "Websites + AI that book the job",
+  "music": "light-1",
+  "targetRate": 3.4,
+  "voice": {
+    "take": 3
+  },
+  "sfx": [
+    {
+      "src": "whoosh",
+      "dt": -0.1,
+      "vol": 0.35,
+      "beat": "hook"
+    },
+    {
+      "src": "stamp",
+      "dt": -0.05,
+      "vol": 0.6,
+      "word": "hired"
+    },
+    {
+      "src": "pop",
+      "dt": 0.0,
+      "vol": 0.45,
+      "word": "sleeps"
+    },
+    {
+      "src": "pop",
+      "dt": 0.0,
+      "vol": 0.45,
+      "word": "off"
+    },
+    {
+      "src": "premium/transform-1.wav",
+      "dt": -0.15,
+      "vol": 0.5,
+      "word": "human"
+    },
+    {
+      "src": "robot",
+      "dt": 0.1,
+      "vol": 0.55,
+      "word": "human"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.15,
+      "vol": 0.5,
+      "beat": "meet"
+    },
+    {
+      "src": "pop",
+      "dt": 0.0,
+      "vol": 0.4,
+      "word": "jay"
+    },
+    {
+      "src": "ding",
+      "dt": 0.0,
+      "vol": 0.35,
+      "word": "solid"
+    },
+    {
+      "src": "foam",
+      "dt": -0.3,
+      "vol": 0.5,
+      "word": "foam"
+    },
+    {
+      "src": "vibrate",
+      "dt": -0.1,
+      "vol": 0.55,
+      "word": "phone",
+      "after": "busy"
+    },
+    {
+      "src": "buzz",
+      "dt": 0.0,
+      "vol": 0.45,
+      "word": "blows"
+    },
+    {
+      "src": "ding",
+      "dt": -0.1,
+      "vol": 0.45,
+      "word": "much"
+    },
+    {
+      "src": "ding",
+      "dt": -0.1,
+      "vol": 0.45,
+      "word": "ceramic",
+      "after": "qs"
+    },
+    {
+      "src": "ding",
+      "dt": -0.1,
+      "vol": 0.45,
+      "word": "spots"
+    },
+    {
+      "src": "ring",
+      "dt": 0.0,
+      "vol": 0.35,
+      "word": "calls"
+    },
+    {
+      "src": "buzz",
+      "dt": 0.0,
+      "vol": 0.5,
+      "word": "booked",
+      "after": "miss"
+    },
+    {
+      "src": "whoosh",
+      "dt": 0.0,
+      "vol": 0.35,
+      "word": "road"
+    },
+    {
+      "src": "riser",
+      "dt": -0.3,
+      "vol": 0.4,
+      "beat": "hire"
+    },
+    {
+      "src": "premium/transform-2.wav",
+      "dt": -0.1,
+      "vol": 0.55,
+      "word": "ai"
+    },
+    {
+      "src": "robot",
+      "dt": 0.0,
+      "vol": 0.5,
+      "word": "assistant"
+    },
+    {
+      "src": "sparkle",
+      "dt": 0.0,
+      "vol": 0.4,
+      "word": "ai"
+    },
+    {
+      "src": "premium/ui-popup.wav",
+      "dt": -0.05,
+      "vol": 0.5,
+      "word": "website",
+      "after": "hire"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.15,
+      "vol": 0.4,
+      "beat": "answer"
+    },
+    {
+      "src": "typing",
+      "dt": -0.2,
+      "vol": 0.35,
+      "word": "asks"
+    },
+    {
+      "src": "pop",
+      "dt": 0.0,
+      "vol": 0.45,
+      "word": "answers"
+    },
+    {
+      "src": "typing",
+      "dt": 0.0,
+      "vol": 0.3,
+      "word": "ceramic",
+      "after": "ceramic"
+    },
+    {
+      "src": "pop",
+      "dt": 0.0,
+      "vol": 0.45,
+      "word": "explains"
+    },
+    {
+      "src": "tap",
+      "dt": 0.0,
+      "vol": 0.5,
+      "word": "quotes"
+    },
+    {
+      "src": "pop",
+      "dt": 0.0,
+      "vol": 0.45,
+      "word": "books"
+    },
+    {
+      "src": "premium/ui-approve.wav",
+      "dt": -0.05,
+      "vol": 0.6,
+      "word": "saturday",
+      "after": "ceramic"
+    },
+    {
+      "src": "cash",
+      "dt": 0.25,
+      "vol": 0.4,
+      "word": "saturday",
+      "after": "ceramic"
+    },
+    {
+      "src": "tick",
+      "dt": 0.0,
+      "vol": 0.35,
+      "beat": "night"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.35,
+      "vol": 0.45,
+      "word": "asleep"
+    },
+    {
+      "src": "snore",
+      "dt": 0.15,
+      "vol": 0.45,
+      "word": "asleep"
+    },
+    {
+      "src": "ding",
+      "dt": -0.1,
+      "vol": 0.4,
+      "word": "taking"
+    },
+    {
+      "src": "ding",
+      "dt": 0.25,
+      "vol": 0.4,
+      "word": "taking"
+    },
+    {
+      "src": "ding",
+      "dt": 0.1,
+      "vol": 0.4,
+      "word": "bookings"
+    },
+    {
+      "src": "birds",
+      "dt": -0.2,
+      "vol": 0.35,
+      "word": "wakes"
+    },
+    {
+      "src": "steps",
+      "dt": 0.1,
+      "vol": 0.4,
+      "word": "wakes"
+    },
+    {
+      "src": "pop",
+      "dt": 0.0,
+      "vol": 0.4,
+      "word": "full",
+      "after": "morning"
+    },
+    {
+      "src": "pop",
+      "dt": 0.0,
+      "vol": 0.4,
+      "word": "weekend"
+    },
+    {
+      "src": "ding",
+      "dt": 0.0,
+      "vol": 0.45,
+      "word": "lead"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.1,
+      "vol": 0.35,
+      "beat": "reveal"
+    },
+    {
+      "src": "sparkle",
+      "dt": 0.0,
+      "vol": 0.45,
+      "word": "bay",
+      "after": "reveal"
+    },
+    {
+      "src": "hit",
+      "dt": -0.1,
+      "vol": 0.55,
+      "word": "wait"
+    },
+    {
+      "src": "robot",
+      "dt": 0.15,
+      "vol": 0.45,
+      "word": "wait"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.1,
+      "vol": 0.35,
+      "beat": "cta"
+    }
+  ]
+}

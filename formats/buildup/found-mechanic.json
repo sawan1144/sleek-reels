@@ -1,0 +1,416 @@
+{
+  "id": "found-mechanic",
+  "composition": "Found",
+  "beats": [
+    {
+      "id": "hook",
+      "say": "[curious] ChatGPT just sent your next customer... to the mechanic across the street."
+    },
+    {
+      "id": "same",
+      "say": "Same street. Same prices. Honestly? You're better."
+    },
+    {
+      "id": "question",
+      "say": "[confused] So why does everyone find him first?"
+    },
+    {
+      "id": "jake",
+      "say": "[playfully] Meet Jake. Saturday morning. His car sounds like a blender full of rocks."
+    },
+    {
+      "id": "google",
+      "say": "He googles best mechanic near me. Their shop? Top three, with a map pin. Yours? Page four."
+    },
+    {
+      "id": "ai",
+      "say": "[laughs] So he asks ChatGPT instead. It recommends... them. Again."
+    },
+    {
+      "id": "why",
+      "say": "[whispers] Because Google and AI only recommend businesses they can read about."
+    },
+    {
+      "id": "site",
+      "say": "Jake opens their website. Real reviews, clear prices, and an AI assistant says hi."
+    },
+    {
+      "id": "chat",
+      "say": "Can you fix it today? Yep. Two PM. Booked."
+    },
+    {
+      "id": "rival",
+      "say": "And you? Never even made the list."
+    },
+    {
+      "id": "reveal",
+      "say": "[excited] So here's the fix. SEO, so you show up for near me. AI search, so ChatGPT recommends you. And a website with an assistant that books every job."
+    },
+    {
+      "id": "close",
+      "say": "Same street. Same Saturday. But now, they find you first."
+    },
+    {
+      "id": "cta",
+      "say": "Want this for your business? Comment FOUND."
+    }
+  ],
+  "you": "MILLER'S GARAGE",
+  "rival": "TURBO AUTO",
+  "domain": "millersgarage.com",
+  "cta": "Comment FOUND",
+  "tagline": "SEO + websites + AI that get you found",
+  "music": "light-1",
+  "targetRate": 3.4,
+  "voice": {
+    "take": 0
+  },
+  "sfx": [
+    {
+      "src": "whoosh",
+      "dt": -0.1,
+      "vol": 0.3,
+      "beat": "hook"
+    },
+    {
+      "src": "sparkle",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "chatgpt"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.4,
+      "word": "chatgpt"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.3,
+      "vol": 0.5,
+      "word": "across"
+    },
+    {
+      "src": "steps",
+      "dt": 0.0,
+      "vol": 0.4,
+      "word": "across"
+    },
+    {
+      "src": "stamp",
+      "dt": -0.05,
+      "vol": 0.5,
+      "word": "street"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.2,
+      "vol": 0.45,
+      "beat": "same"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "prices"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.2,
+      "vol": 0.4,
+      "word": "honestly"
+    },
+    {
+      "src": "ding",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "better"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.1,
+      "vol": 0.35,
+      "beat": "question"
+    },
+    {
+      "src": "hit",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "everyone"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.2,
+      "vol": 0.5,
+      "beat": "jake"
+    },
+    {
+      "src": "pop",
+      "dt": 0.0,
+      "vol": 0.45,
+      "word": "meet"
+    },
+    {
+      "src": "birds",
+      "dt": 0.0,
+      "vol": 0.3,
+      "word": "saturday"
+    },
+    {
+      "src": "scratch",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "blender"
+    },
+    {
+      "src": "boom",
+      "dt": -0.05,
+      "vol": 0.35,
+      "word": "rocks"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.2,
+      "vol": 0.4,
+      "beat": "google"
+    },
+    {
+      "src": "typing",
+      "dt": 0.0,
+      "vol": 0.45,
+      "word": "googles"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "top"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "three"
+    },
+    {
+      "src": "ding",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "pin"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.1,
+      "vol": 0.45,
+      "word": "yours"
+    },
+    {
+      "src": "tick",
+      "dt": 0.0,
+      "vol": 0.35,
+      "word": "yours"
+    },
+    {
+      "src": "buzz",
+      "dt": -0.05,
+      "vol": 0.5,
+      "word": "four"
+    },
+    {
+      "src": "typing",
+      "dt": 0.0,
+      "vol": 0.4,
+      "word": "asks"
+    },
+    {
+      "src": "sparkle",
+      "dt": -0.1,
+      "vol": 0.4,
+      "word": "recommends"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "them"
+    },
+    {
+      "src": "stamp",
+      "dt": -0.05,
+      "vol": 0.55,
+      "word": "again"
+    },
+    {
+      "src": "riser",
+      "dt": -0.3,
+      "vol": 0.4,
+      "beat": "why"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.1,
+      "vol": 0.35,
+      "word": "recommend",
+      "after": "why"
+    },
+    {
+      "src": "chime",
+      "dt": -0.05,
+      "vol": 0.35,
+      "word": "read"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.2,
+      "vol": 0.4,
+      "beat": "site"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "reviews"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "prices",
+      "after": "site"
+    },
+    {
+      "src": "premium/transform-2.wav",
+      "dt": -0.1,
+      "vol": 0.5,
+      "word": "ai",
+      "after": "site"
+    },
+    {
+      "src": "robot",
+      "dt": -0.1,
+      "vol": 0.5,
+      "word": "hi"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "can",
+      "after": "chat"
+    },
+    {
+      "src": "typing",
+      "dt": 0.15,
+      "vol": 0.3,
+      "word": "today"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.5,
+      "word": "yep"
+    },
+    {
+      "src": "premium/ui-approve.wav",
+      "dt": -0.05,
+      "vol": 0.6,
+      "word": "booked"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.2,
+      "vol": 0.45,
+      "beat": "rival"
+    },
+    {
+      "src": "pop",
+      "dt": -0.1,
+      "vol": 0.45,
+      "word": "never"
+    },
+    {
+      "src": "sadhorn",
+      "dt": -0.05,
+      "vol": 0.4,
+      "word": "list"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.1,
+      "vol": 0.35,
+      "beat": "reveal"
+    },
+    {
+      "src": "pop",
+      "dt": -0.08,
+      "vol": 0.5,
+      "word": "seo"
+    },
+    {
+      "src": "ding",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "show"
+    },
+    {
+      "src": "pop",
+      "dt": -0.08,
+      "vol": 0.5,
+      "word": "ai",
+      "after": "reveal"
+    },
+    {
+      "src": "sparkle",
+      "dt": -0.05,
+      "vol": 0.4,
+      "word": "recommends",
+      "after": "reveal"
+    },
+    {
+      "src": "robot",
+      "dt": -0.05,
+      "vol": 0.4,
+      "word": "assistant"
+    },
+    {
+      "src": "pop",
+      "dt": -0.08,
+      "vol": 0.5,
+      "word": "books"
+    },
+    {
+      "src": "crowd",
+      "dt": 0.0,
+      "vol": 0.45,
+      "word": "street",
+      "after": "close"
+    },
+    {
+      "src": "steps",
+      "dt": 0.0,
+      "vol": 0.35,
+      "word": "saturday",
+      "after": "close"
+    },
+    {
+      "src": "bell",
+      "dt": -0.1,
+      "vol": 0.5,
+      "word": "first",
+      "after": "close"
+    },
+    {
+      "src": "cash",
+      "dt": 0.2,
+      "vol": 0.45,
+      "word": "first",
+      "after": "close"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.1,
+      "vol": 0.35,
+      "beat": "cta"
+    }
+  ]
+}

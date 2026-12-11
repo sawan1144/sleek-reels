@@ -28,6 +28,16 @@ const STYLES = {
     intro: ["tense string tremolo", "timpani roll building", "no beat"],
     drop: ["giant orchestra hit on the first beat", "brass stabs", "hard trap drums", "808 slides", "relentless energy"],
   },
+  light: {
+    global: ["playful modern minimal beat", "plucky synths and soft marimba", "upbeat and clean", "light snappy percussion", "explainer video background", "instrumental"],
+    intro: ["plucky synth", "no drums"],
+    drop: ["bouncy groove", "snappy claps", "light bass", "bright and confident"],
+  },
+  slowed: {
+    global: ["slowed and reverb", "dreamy emotional melodic trap instrumental", "warm and nostalgic", "soft piano and airy synth pads"],
+    intro: ["soft piano", "no drums"],
+    drop: ["laid-back soft 808s", "gentle drums", "spacious reverb", "steady mood"],
+  },
   "funk-brass": {
     global: ["absurd and fun", "funky", "big brass section", "instrumental", "hype"],
     intro: ["record scratch and a single bass note", "anticipation", "no drums"],

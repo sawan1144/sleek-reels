@@ -6,6 +6,36 @@ import type { StoryProps } from "./story/types";
 import { HookPromo } from "./hook/HookPromo";
 import type { HookPromoProps } from "./hook/types";
 import { Montage, type MontageProps } from "./montage/Montage";
+import { LaptopFilm, type LaptopFilmProps } from "./laptop/LaptopFilm";
+import { Scenario, type ScenarioProps } from "./scenario/Scenario";
+import { BuildUp, type BuildUpProps } from "./buildup/BuildUp";
+import { Steal, type StealProps } from "./buildup/Steal";
+import { Bot, type BotProps } from "./buildup/Bot";
+import { StealBot, type StealBotProps } from "./buildup/StealBot";
+import { Pizza, type PizzaProps } from "./buildup/Pizza";
+import { Found, type FoundProps } from "./buildup/Found";
+import { Leak, type LeakProps } from "./buildup/Leak";
+import { Case, type CaseProps } from "./buildup/Case";
+import { PaperPath, type PaperPathProps } from "./buildup/PaperPath";
+import { Heat, type HeatProps } from "./buildup/Heat";
+import { Doc, type DocProps } from "./buildup/Doc";
+import { Doc3D, type Doc3DProps } from "./buildup/Doc3D";
+import { Lights, type LightsProps } from "./buildup/Lights";
+import { Garage, type GarageProps } from "./buildup/Garage";
+import { Roof, type RoofProps } from "./buildup/Roof";
+import { Dogs, type DogsProps } from "./buildup/Dogs";
+
+const laptopDefaults: LaptopFilmProps = {
+  fps: 30,
+  width: 1080,
+  height: 1920,
+  total: 17,
+  screen: "screen.mp4",
+  caption: "This is what $999 gets you",
+  handle: "@sleekstudio.dev",
+  endAt: 15.2,
+  music: null,
+};
 
 // Studio preview defaults. Real renders get props from pipeline/make-reel.mjs.
 const defaultProps: ReelProps = {
@@ -88,6 +118,276 @@ const montageDefaults: MontageProps = {
 
 export const RemotionRoot = () => (
   <>
+    <Composition
+      id="Dogs"
+      component={Dogs}
+      defaultProps={{ fps: 30, width: 1080, height: 1920, total: 10, endAt: 8, beats: {}, words: [], voice: { src: "voice.wav", at: 0 }, music: null, sfx: [], you: "GOOD BOYS", domain: "goodboysdogsalon.com", endCard: storyDefaults.endCard } as DogsProps}
+      fps={30}
+      width={1080}
+      height={1920}
+      durationInFrames={1}
+      calculateMetadata={({ props }) => ({
+        fps: props.fps,
+        width: props.width,
+        height: props.height,
+        durationInFrames: Math.ceil(props.total * props.fps),
+      })}
+    />
+    <Composition
+      id="Roof"
+      component={Roof}
+      defaultProps={{ fps: 30, width: 1080, height: 1920, total: 10, endAt: 8, beats: {}, words: [], voice: { src: "voice.wav", at: 0 }, music: null, sfx: [], you: "SUMMIT ROOFING", domain: "summitroofing.com", endCard: storyDefaults.endCard } as RoofProps}
+      fps={30}
+      width={1080}
+      height={1920}
+      durationInFrames={1}
+      calculateMetadata={({ props }) => ({
+        fps: props.fps,
+        width: props.width,
+        height: props.height,
+        durationInFrames: Math.ceil(props.total * props.fps),
+      })}
+    />
+    <Composition
+      id="Garage"
+      component={Garage}
+      defaultProps={{ fps: 30, width: 1080, height: 1920, total: 10, endAt: 8, beats: {}, words: [], voice: { src: "voice.wav", at: 0 }, music: null, sfx: [], you: "RED LINE AUTO", domain: "redlineauto.com", endCard: storyDefaults.endCard } as GarageProps}
+      fps={30}
+      width={1080}
+      height={1920}
+      durationInFrames={1}
+      calculateMetadata={({ props }) => ({
+        fps: props.fps,
+        width: props.width,
+        height: props.height,
+        durationInFrames: Math.ceil(props.total * props.fps),
+      })}
+    />
+    <Composition
+      id="Lights"
+      component={Lights}
+      defaultProps={{ fps: 30, width: 1080, height: 1920, total: 10, endAt: 8, beats: {}, words: [], voice: { src: "voice.wav", at: 0 }, music: null, sfx: [], you: "MIKE'S ELECTRIC", domain: "mikeselectric.com", endCard: storyDefaults.endCard } as LightsProps}
+      fps={30}
+      width={1080}
+      height={1920}
+      durationInFrames={1}
+      calculateMetadata={({ props }) => ({
+        fps: props.fps,
+        width: props.width,
+        height: props.height,
+        durationInFrames: Math.ceil(props.total * props.fps),
+      })}
+    />
+    <Composition
+      id="Doc3D"
+      component={Doc3D}
+      defaultProps={{ fps: 30, width: 1080, height: 1920, total: 10, endAt: 8, beats: {}, words: [], voice: { src: "voice.wav", at: 0 }, music: null, sfx: [], you: "HARBOR PLUMBING", domain: "sleekstudio.dev", endCard: storyDefaults.endCard } as Doc3DProps}
+      fps={30}
+      width={1080}
+      height={1920}
+      durationInFrames={1}
+      calculateMetadata={({ props }) => ({
+        fps: props.fps,
+        width: props.width,
+        height: props.height,
+        durationInFrames: Math.ceil(props.total * props.fps),
+      })}
+    />
+    <Composition
+      id="Doc"
+      component={Doc}
+      defaultProps={{ fps: 30, width: 1080, height: 1920, total: 10, endAt: 8, beats: {}, words: [], voice: { src: "voice.wav", at: 0 }, music: null, sfx: [], you: "HARBOR PLUMBING", domain: "sleekstudio.dev", endCard: storyDefaults.endCard } as DocProps}
+      fps={30}
+      width={1080}
+      height={1920}
+      durationInFrames={1}
+      calculateMetadata={({ props }) => ({
+        fps: props.fps,
+        width: props.width,
+        height: props.height,
+        durationInFrames: Math.ceil(props.total * props.fps),
+      })}
+    />
+    <Composition
+      id="Heat"
+      component={Heat}
+      defaultProps={{ fps: 30, width: 1080, height: 1920, total: 10, endAt: 8, beats: {}, words: [], voice: { src: "voice.wav", at: 0 }, music: null, sfx: [], you: "TONY'S HEATING", domain: "tonysheating.com", endCard: storyDefaults.endCard } as HeatProps}
+      fps={30}
+      width={1080}
+      height={1920}
+      durationInFrames={1}
+      calculateMetadata={({ props }) => ({
+        fps: props.fps,
+        width: props.width,
+        height: props.height,
+        durationInFrames: Math.ceil(props.total * props.fps),
+      })}
+    />
+    <Composition
+      id="PaperPath"
+      component={PaperPath}
+      defaultProps={{ fps: 30, width: 1080, height: 1920, total: 10, endAt: 8, beats: {}, words: [], voice: { src: "voice.wav", at: 0 }, music: null, sfx: [], you: "BRIGHT SMILE DENTAL", rival: "CITY DENTAL", domain: "brightsmile.com", endCard: storyDefaults.endCard } as PaperPathProps}
+      fps={30}
+      width={1080}
+      height={1920}
+      durationInFrames={1}
+      calculateMetadata={({ props }) => ({
+        fps: props.fps,
+        width: props.width,
+        height: props.height,
+        durationInFrames: Math.ceil(props.total * props.fps),
+      })}
+    />
+    <Composition
+      id="Leak"
+      component={Leak}
+      defaultProps={{ fps: 30, width: 1080, height: 1920, total: 10, endAt: 8, beats: {}, words: [], voice: { src: "voice.wav", at: 0 }, music: null, sfx: [], you: "DAVE'S PLUMBING", domain: "davesplumbing.com", endCard: storyDefaults.endCard } as LeakProps}
+      fps={30}
+      width={1080}
+      height={1920}
+      durationInFrames={1}
+      calculateMetadata={({ props }) => ({
+        fps: props.fps,
+        width: props.width,
+        height: props.height,
+        durationInFrames: Math.ceil(props.total * props.fps),
+      })}
+    />
+    <Composition
+      id="Case"
+      component={Case}
+      defaultProps={{ fps: 30, width: 1080, height: 1920, total: 10, endAt: 8, beats: {}, words: [], voice: { src: "voice.wav", at: 0 }, music: null, sfx: [], you: "ROSA'S SALON", domain: "rosassalon.com", endCard: storyDefaults.endCard } as CaseProps}
+      fps={30}
+      width={1080}
+      height={1920}
+      durationInFrames={1}
+      calculateMetadata={({ props }) => ({
+        fps: props.fps,
+        width: props.width,
+        height: props.height,
+        durationInFrames: Math.ceil(props.total * props.fps),
+      })}
+    />
+    <Composition
+      id="Found"
+      component={Found}
+      defaultProps={{ fps: 30, width: 1080, height: 1920, total: 10, endAt: 8, beats: {}, words: [], voice: { src: "voice.wav", at: 0 }, music: null, sfx: [], you: "MILLER'S GARAGE", rival: "TURBO AUTO", domain: "millersgarage.com", endCard: storyDefaults.endCard } as FoundProps}
+      fps={30}
+      width={1080}
+      height={1920}
+      durationInFrames={1}
+      calculateMetadata={({ props }) => ({
+        fps: props.fps,
+        width: props.width,
+        height: props.height,
+        durationInFrames: Math.ceil(props.total * props.fps),
+      })}
+    />
+    <Composition
+      id="Pizza"
+      component={Pizza}
+      defaultProps={{ fps: 30, width: 1080, height: 1920, total: 10, endAt: 8, beats: {}, words: [], voice: { src: "voice.wav", at: 0 }, music: null, sfx: [], you: "NONNA'S PIZZA", rival: "PIZZA PALACE", domain: "nonnaspizza.com", endCard: storyDefaults.endCard } as PizzaProps}
+      fps={30}
+      width={1080}
+      height={1920}
+      durationInFrames={1}
+      calculateMetadata={({ props }) => ({
+        fps: props.fps,
+        width: props.width,
+        height: props.height,
+        durationInFrames: Math.ceil(props.total * props.fps),
+      })}
+    />
+    <Composition
+      id="StealBot"
+      component={StealBot}
+      defaultProps={{ fps: 30, width: 1080, height: 1920, total: 10, endAt: 8, beats: {}, words: [], voice: { src: "voice.wav", at: 0 }, music: null, sfx: [], you: "RIDGE ROOFING", rival: "APEX ROOFING", domain: "ridgeroofing.com", endCard: storyDefaults.endCard } as StealBotProps}
+      fps={30}
+      width={1080}
+      height={1920}
+      durationInFrames={1}
+      calculateMetadata={({ props }) => ({
+        fps: props.fps,
+        width: props.width,
+        height: props.height,
+        durationInFrames: Math.ceil(props.total * props.fps),
+      })}
+    />
+    <Composition
+      id="Bot"
+      component={Bot}
+      defaultProps={{ fps: 30, width: 1080, height: 1920, total: 10, endAt: 8, beats: {}, words: [], voice: { src: "voice.mp3", at: 0 }, music: null, sfx: [], you: "JAY'S DETAILING", domain: "jaysdetailing.com", endCard: storyDefaults.endCard } as BotProps}
+      fps={30}
+      width={1080}
+      height={1920}
+      durationInFrames={1}
+      calculateMetadata={({ props }) => ({
+        fps: props.fps,
+        width: props.width,
+        height: props.height,
+        durationInFrames: Math.ceil(props.total * props.fps),
+      })}
+    />
+    <Composition
+      id="Steal"
+      component={Steal}
+      defaultProps={{ fps: 30, width: 1080, height: 1920, total: 10, endAt: 8, beats: {}, words: [], voice: { src: "voice.mp3", at: 0 }, music: null, sfx: [], you: "RIDGE ROOFING", rival: "APEX ROOFING", domain: "ridgeroofing.com", endCard: storyDefaults.endCard } as StealProps}
+      fps={30}
+      width={1080}
+      height={1920}
+      durationInFrames={1}
+      calculateMetadata={({ props }) => ({
+        fps: props.fps,
+        width: props.width,
+        height: props.height,
+        durationInFrames: Math.ceil(props.total * props.fps),
+      })}
+    />
+    <Composition
+      id="BuildUp"
+      component={BuildUp}
+      defaultProps={{ fps: 30, width: 1080, height: 1920, total: 10, endAt: 8, beats: {}, words: [], voice: { src: "voice.mp3", at: 0 }, music: null, sfx: [], business: "RIDGE ROOFING", domain: "ridgeroofing.com", endCard: storyDefaults.endCard } as BuildUpProps}
+      fps={30}
+      width={1080}
+      height={1920}
+      durationInFrames={1}
+      calculateMetadata={({ props }) => ({
+        fps: props.fps,
+        width: props.width,
+        height: props.height,
+        durationInFrames: Math.ceil(props.total * props.fps),
+      })}
+    />
+    <Composition
+      id="Scenario"
+      component={Scenario}
+      defaultProps={{ fps: 30, width: 1080, height: 1920, total: 10, endAt: 8, beats: {}, words: [], highlight: [], voice: { src: "voice.mp3", at: 0 }, music: null, sfx: [], endCard: storyDefaults.endCard, palette: storyDefaults.palette } as ScenarioProps}
+      fps={30}
+      width={1080}
+      height={1920}
+      durationInFrames={1}
+      calculateMetadata={({ props }) => ({
+        fps: props.fps,
+        width: props.width,
+        height: props.height,
+        durationInFrames: Math.ceil(props.total * props.fps),
+      })}
+    />
+    <Composition
+      id="LaptopFilm"
+      component={LaptopFilm}
+      defaultProps={laptopDefaults}
+      fps={30}
+      width={1080}
+      height={1920}
+      durationInFrames={1}
+      calculateMetadata={({ props }) => ({
+        fps: props.fps,
+        width: props.width,
+        height: props.height,
+        durationInFrames: Math.ceil(props.total * props.fps),
+      })}
+    />
     <Composition
       id="Montage"
       component={Montage}

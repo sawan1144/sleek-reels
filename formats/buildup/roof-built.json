@@ -1,0 +1,487 @@
+{
+  "id": "roof-built",
+  "composition": "Roof",
+  "beats": [
+    {
+      "id": "open",
+      "say": "[playfully] You start a roofing company. First call, a leaky roof. You climb up, patch it, and the family's thrilled."
+    },
+    {
+      "id": "storm",
+      "say": "Then a hailstorm hits, and the whole street needs new roofs."
+    },
+    {
+      "id": "phone",
+      "say": "Now your phone won't stop ringing while you're up on a roof. Half the calls go to voicemail."
+    },
+    {
+      "id": "site",
+      "say": "So you put up a website. Photos, prices, free quotes."
+    },
+    {
+      "id": "seo",
+      "say": "But nobody finds it. So you add SEO, and now roofer near me shows you first."
+    },
+    {
+      "id": "ai",
+      "say": "Then people ask ChatGPT for the best roofer in town, and it says your name."
+    },
+    {
+      "id": "bot",
+      "say": "So you add an AI assistant that answers every question and books inspections, even at midnight."
+    },
+    {
+      "id": "end",
+      "say": "Now you just fix roofs. Everything else runs itself."
+    },
+    {
+      "id": "congrats",
+      "say": "[excited] Congrats, you just built the full Sleek Studio setup. Website, SEO, AI search, and an AI assistant."
+    },
+    {
+      "id": "cta",
+      "say": "Want it all? Comment ROOF."
+    }
+  ],
+  "you": "SUMMIT ROOFING",
+  "rival": "",
+  "domain": "summitroofing.com",
+  "cta": "Comment ROOF",
+  "tagline": "Website + SEO + AI search + AI assistant",
+  "music": "light-1",
+  "targetRate": 3.4,
+  "voice": {
+    "take": 2
+  },
+  "sfx": [
+    {
+      "src": "engine",
+      "dt": -0.37,
+      "vol": 0.35,
+      "beat": "open"
+    },
+    {
+      "src": "premium/whoosh-deep-1.wav",
+      "dt": -0.2,
+      "vol": 0.4,
+      "word": "company"
+    },
+    {
+      "src": "sparkle",
+      "dt": 0,
+      "vol": 0.35,
+      "word": "company"
+    },
+    {
+      "src": "pop",
+      "dt": -0.1,
+      "vol": 0.4,
+      "word": "company"
+    },
+    {
+      "src": "ring",
+      "dt": -0.1,
+      "vol": 0.45,
+      "word": "first",
+      "after": "open"
+    },
+    {
+      "src": "pop",
+      "dt": 0,
+      "vol": 0.3,
+      "word": "call"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.35,
+      "vol": 0.45,
+      "word": "leaky"
+    },
+    {
+      "src": "drip",
+      "dt": 0.1,
+      "vol": 0.45,
+      "word": "leaky"
+    },
+    {
+      "src": "ladder",
+      "dt": -0.1,
+      "vol": 0.45,
+      "word": "climb"
+    },
+    {
+      "src": "hammer",
+      "dt": -0.05,
+      "vol": 0.55,
+      "word": "patch"
+    },
+    {
+      "src": "sparkle",
+      "dt": 0.5,
+      "vol": 0.35,
+      "word": "patch"
+    },
+    {
+      "src": "chime",
+      "dt": 0.55,
+      "vol": 0.3,
+      "word": "patch"
+    },
+    {
+      "src": "pop",
+      "dt": -0.15,
+      "vol": 0.35,
+      "word": "thrilled"
+    },
+    {
+      "src": "ding",
+      "dt": 0,
+      "vol": 0.3,
+      "word": "thrilled"
+    },
+    {
+      "src": "wind",
+      "dt": -0.3,
+      "vol": 0.35,
+      "word": "hailstorm"
+    },
+    {
+      "src": "hail",
+      "dt": -0.1,
+      "vol": 0.55,
+      "word": "hailstorm"
+    },
+    {
+      "src": "thunder",
+      "dt": -0.05,
+      "vol": 0.6,
+      "word": "hits"
+    },
+    {
+      "src": "rain",
+      "dt": 0.2,
+      "vol": 0.3,
+      "word": "hits"
+    },
+    {
+      "src": "crowd",
+      "dt": -0.1,
+      "vol": 0.45,
+      "word": "whole"
+    },
+    {
+      "src": "steps",
+      "dt": 0.2,
+      "vol": 0.35,
+      "word": "whole"
+    },
+    {
+      "src": "ring",
+      "dt": -0.1,
+      "vol": 0.5,
+      "word": "phone",
+      "after": "phone"
+    },
+    {
+      "src": "vibrate",
+      "dt": 0,
+      "vol": 0.4,
+      "word": "ringing"
+    },
+    {
+      "src": "ring",
+      "dt": 0,
+      "vol": 0.35,
+      "word": "half"
+    },
+    {
+      "src": "buzz",
+      "dt": -0.05,
+      "vol": 0.5,
+      "word": "voicemail"
+    },
+    {
+      "src": "stamp",
+      "dt": 0,
+      "vol": 0.45,
+      "word": "voicemail"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.1,
+      "vol": 0.4,
+      "beat": "site"
+    },
+    {
+      "src": "premium/ui-approve.wav",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "website",
+      "after": "site"
+    },
+    {
+      "src": "pop",
+      "dt": -0.1,
+      "vol": 0.35,
+      "word": "photos"
+    },
+    {
+      "src": "pop",
+      "dt": -0.1,
+      "vol": 0.35,
+      "word": "prices"
+    },
+    {
+      "src": "pop",
+      "dt": -0.05,
+      "vol": 0.4,
+      "word": "free"
+    },
+    {
+      "src": "click",
+      "dt": 0,
+      "vol": 0.35,
+      "word": "quotes"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.1,
+      "vol": 0.4,
+      "beat": "seo"
+    },
+    {
+      "src": "crickets",
+      "dt": -0.1,
+      "vol": 0.4,
+      "word": "nobody"
+    },
+    {
+      "src": "wind",
+      "dt": 0,
+      "vol": 0.25,
+      "word": "nobody"
+    },
+    {
+      "src": "premium/whoosh-deep-1.wav",
+      "dt": -0.2,
+      "vol": 0.45,
+      "word": "seo",
+      "after": "seo"
+    },
+    {
+      "src": "typing",
+      "dt": -0.55,
+      "vol": 0.35,
+      "word": "near"
+    },
+    {
+      "src": "impact",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "first",
+      "after": "seo"
+    },
+    {
+      "src": "chime",
+      "dt": 0.1,
+      "vol": 0.35,
+      "word": "first",
+      "after": "seo"
+    },
+    {
+      "src": "hammer",
+      "dt": 0.25,
+      "vol": 0.3,
+      "word": "first",
+      "after": "seo"
+    },
+    {
+      "src": "swoosh",
+      "dt": 0.15,
+      "vol": 0.55,
+      "beat": "ai"
+    },
+    {
+      "src": "typing",
+      "dt": 0.2,
+      "vol": 0.3,
+      "word": "best"
+    },
+    {
+      "src": "ding",
+      "dt": 0,
+      "vol": 0.4,
+      "word": "says"
+    },
+    {
+      "src": "pop",
+      "dt": 0,
+      "vol": 0.35,
+      "word": "name"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.4,
+      "vol": 0.55,
+      "beat": "bot"
+    },
+    {
+      "src": "pop",
+      "dt": 0.05,
+      "vol": 0.3,
+      "beat": "bot"
+    },
+    {
+      "src": "pop",
+      "dt": 0.17,
+      "vol": 0.3,
+      "beat": "bot"
+    },
+    {
+      "src": "pop",
+      "dt": 0.29,
+      "vol": 0.3,
+      "beat": "bot"
+    },
+    {
+      "src": "pop",
+      "dt": 0.41,
+      "vol": 0.3,
+      "beat": "bot"
+    },
+    {
+      "src": "premium/transform-2.wav",
+      "dt": -0.1,
+      "vol": 0.5,
+      "word": "assistant",
+      "after": "bot"
+    },
+    {
+      "src": "robot",
+      "dt": 0.2,
+      "vol": 0.45,
+      "word": "assistant",
+      "after": "bot"
+    },
+    {
+      "src": "ding",
+      "dt": 0,
+      "vol": 0.35,
+      "word": "answers"
+    },
+    {
+      "src": "ding",
+      "dt": 0.15,
+      "vol": 0.3,
+      "word": "answers"
+    },
+    {
+      "src": "ding",
+      "dt": 0.3,
+      "vol": 0.3,
+      "word": "answers"
+    },
+    {
+      "src": "premium/ui-approve.wav",
+      "dt": -0.05,
+      "vol": 0.45,
+      "word": "books"
+    },
+    {
+      "src": "tap",
+      "dt": 0,
+      "vol": 0.35,
+      "word": "inspections"
+    },
+    {
+      "src": "tap",
+      "dt": 0.15,
+      "vol": 0.3,
+      "word": "inspections"
+    },
+    {
+      "src": "crickets",
+      "dt": -0.1,
+      "vol": 0.3,
+      "word": "midnight"
+    },
+    {
+      "src": "ding",
+      "dt": 0.25,
+      "vol": 0.4,
+      "word": "midnight"
+    },
+    {
+      "src": "swoosh",
+      "dt": -0.1,
+      "vol": 0.4,
+      "beat": "end"
+    },
+    {
+      "src": "hammer",
+      "dt": 0,
+      "vol": 0.5,
+      "word": "fix",
+      "after": "end"
+    },
+    {
+      "src": "sparkle",
+      "dt": 0.3,
+      "vol": 0.4,
+      "word": "roofs",
+      "after": "end"
+    },
+    {
+      "src": "cash",
+      "dt": 0,
+      "vol": 0.4,
+      "word": "itself"
+    },
+    {
+      "src": "confetti",
+      "dt": -0.05,
+      "vol": 0.55,
+      "word": "congrats"
+    },
+    {
+      "src": "premium/whoosh-deep-2.wav",
+      "dt": 0.2,
+      "vol": 0.35,
+      "word": "congrats"
+    },
+    {
+      "src": "pop",
+      "dt": 0,
+      "vol": 0.4,
+      "word": "website",
+      "after": "congrats"
+    },
+    {
+      "src": "pop",
+      "dt": 0,
+      "vol": 0.4,
+      "word": "seo",
+      "after": "congrats"
+    },
+    {
+      "src": "pop",
+      "dt": 0,
+      "vol": 0.4,
+      "word": "ai",
+      "after": "congrats"
+    },
+    {
+      "src": "pop",
+      "dt": -0.3,
+      "vol": 0.4,
+      "word": "assistant",
+      "after": "congrats"
+    },
+    {
+      "src": "whoosh",
+      "dt": -0.1,
+      "vol": 0.35,
+      "beat": "cta"
+    }
+  ]
+}
